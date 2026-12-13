@@ -1,1 +1,13 @@
-{"pairs": {}, "claims": {}}
+{
+  "pairs": {
+    "agent-skill-drift-habits|obsidian-hermes-agent-workflow": "judge: same author, the habits are a follow-up to the workflow",
+    "agent-mistakes-to-checks|ai-group-shot-retouch": "judge: a PR-review prompt vs an image retouch log, no shared claim",
+    "claude-blender-samurai-build|hollow-warden-blender-repos": "judge: two Claude-in-Blender character builds, they agree",
+    "agent-mistakes-to-checks|model-routing-orchestrator-prompt": "judge: mistake review vs model routing, different subjects",
+    "agent-harness-roadmap|langchain-persistent-agents-paper": "judge: both say keep state in the runtime, they agree",
+    "app-growth-checklist|tiktok-slideshow-app-marketing": "judge: both push organic short-form, the playbook is one item of the checklist",
+    "claude-code-agent-tree|model-routing-orchestrator-prompt": "judge: two compatible routing recipes, Fable orchestrates in both",
+    "agent-mistakes-to-checks|agents-md-eval-trim": "judge: both turn rules into checks, they agree"
+  },
+  "claims": {}
+}

@@ -1501,3 +1501,15 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 ## [2026-12-10 11:02] system | fix: site-reader ignore step builds when the last deployed commit is outside Vercel's shallow clone · ad250ed
 
 ## [2026-12-11 08:43] suggest | suggest: 2 build ideas for 2026-12-11 · 1a7a8c7
+
+## [2026-12-11 22:12] ingest | add: Video edit shaders · 2b15090
+- M ME.md
+- M TASTE.md
+- M topics/gamedev/anyvfx-shader-skill.md
+- M topics/gamedev/glsl-studies-shader-library.md
+- A topics/video-editing/video-edit-shaders-skill.jpg
+- A topics/video-editing/video-edit-shaders-skill.md
+
+## [2026-12-12 08:43] suggest | suggest: 3 build ideas for 2026-12-12 · b6cfece
+
+## [2026-12-13 08:43] suggest | suggest: 2 build ideas for 2026-12-13 · 53cced4

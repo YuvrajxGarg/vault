@@ -22,4 +22,4 @@ Stm: split any song into vocals, drums, bass and other stems with the Demucs mod
 
 ## Notes
 - Label: [[pxlvzn-label]].
-- [[omnivoice-voice-cloning]]: both audio
+- [[omnivoice-voice-cloning]]: open-source audio models for edits

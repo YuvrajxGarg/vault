@@ -4,7 +4,7 @@ about: how to show agents at work, from status cards and toasts to boards, repla
 match: [agent-ui]
 notes: [agent-issue-stack-component, agentic-toasts-ui, prompt-history-branch-ui, claptrap-agent-app, yoji-agentic-workspace]
 added: 2026-12-08
-synthesized: 2026-12-08
+synthesized: 2026-12-13
 ---
 
 ## Overview
@@ -12,7 +12,8 @@ synthesized: 2026-12-08
 The saved references show agent work as objects you can glance at and act on, not as a chat
 log: a deck of task cards ([[agent-issue-stack-component]]), toasts whose glyph is the state
 ([[agentic-toasts-ui]]), a live test chart ([[agent-test-run-visualiser]]), a prompt history
-that branches like git ([[prompt-history-branch-ui]]). Full apps put agents next to tasks,
+that branches like git ([[prompt-history-branch-ui]]), a lead agent fanning out to subagent
+cards that merge back into one summary ([[uiarc-multi-agent-run]]). Full apps put agents next to tasks,
 inbox and docs, each with a name and a face ([[yoji-agentic-workspace]], [[claptrap-agent-app]]).
 Two VZN to-dos come straight out of this: a live handoff board and a scrubbable session replay
 ([[vzn-agent-handoff-board]], [[vzn-session-replay]]).
@@ -24,6 +25,9 @@ Two VZN to-dos come straight out of this: a live handoff board and a scrubbable 
   [[agent-test-run-visualiser]]).
 - **One card per task.** PR or branch, title, one status line, priority, diff size, which
   agent; stack or cycle through them ([[agent-issue-stack-component]]).
+- **Show the fan-out.** A lead agent's tasks drawn as a tree down to one card per subagent,
+  each with its model, live status, tool calls, tokens and cost, then a merged summary and a
+  footer with total cost and wall time ([[uiarc-multi-agent-run]]).
 - **Never overwrite, branch.** Editing an old prompt starts v2 instead of replacing the answer,
   with files touched and cost on every row ([[prompt-history-branch-ui]]).
 - **Agents as a crew.** Named agents with mascots or personas, messaging each other and
@@ -35,12 +39,15 @@ Two VZN to-dos come straight out of this: a live handoff board and a scrubbable 
 
 ## Open questions
 
-- Which of these looks fits VZN's Activity tab first: the issue stack or the handoff board?
+- Which of these looks fits VZN's Activity tab first: the issue stack, the handoff board or
+  the fan-out tree?
+- Cost per agent is on the fan-out cards and the prompt history; does VZN's cost-per-thread
+  idea want the same per-row number ([[vzn-cost-per-thread]])?
 
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_10 notes, 1 new since the last synthesis (2026-12-08). Members: notes tagged #agent-ui plus the `notes:` list._
+_10 notes. Members: notes tagged #agent-ui plus the `notes:` list._
 
 ### Ideas and thoughts
 
@@ -54,7 +61,7 @@ _10 notes, 1 new since the last synthesis (2026-12-08). Members: notes tagged #a
 
 ### Libraries and assets
 
-- [[uiarc-multi-agent-run]] UIArc multi-agent run: one lead agent plans, four subagents build, shown live as a UI · _new since synthesis_
+- [[uiarc-multi-agent-run]] UIArc multi-agent run: one lead agent plans, four subagents build, shown live as a UI
 
 ### References
 

@@ -24,5 +24,5 @@ https://x.com/JungleSilicon/status/2121782359901212987
 ## Notes
 Related: [[sprite-stacking-pixel-art]] (another way to give pixel art a 3D turn).
 - [[4dgs-single-video-test]]: another gaussian splat test
-- [[deformable-gaussian-splats-sim]]: both gaussian-splat
-- [[gameable-splat-character]]: both gaussian-splat
+- [[deformable-gaussian-splats-sim]]: new things done with gaussian splats
+- [[gameable-splat-character]]: gaussian splats rendered live

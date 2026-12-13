@@ -21,6 +21,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 - [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (10 notes)
 - [AI video generation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/ai-video-generation.md): making and fixing video with AI models, from prompting and relighting to upscaling and compositing (11 notes)
 - [Browser games](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/browser-games.md): small games that run in a browser tab, his own and the ones he saved as references (15 notes)
+- [VFX and shaders](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/vfx-and-shaders.md): real-time game effects, shaders an agent can write, and VFX tools for footage (19 notes)
 
 ## Catalogs
 

@@ -22,4 +22,4 @@ found this cool sprites database for games i build
 
 ## Notes
 - [[sprite-stacking-pixel-art]]: pixel-art sprites
-- [[sprite-sheet-spectrogram-prompt]]: both sprites, game-assets, pixel-art
+- [[sprite-sheet-spectrogram-prompt]]: ways to get pixel-art sprites

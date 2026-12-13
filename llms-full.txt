@@ -697,7 +697,7 @@ https://x.com/hino_alex_/status/2128740703903916519?a=CRPa6vcU7qYthAM8sfY&s=46
 ## Notes
 - [[hollow-warden-blender-repos]]: more Blender rigging tools for characters
 - [[ac9-cloth-sim-agent]]: same clothed-character work, but simulation instead of weights
-- [[human-generator-blender-addon]]: both plugin, blender, 3d-character
+- [[human-generator-blender-addon]]: Blender addons for dressed characters
 
 ============================================================
 Quorum Godot devlog  (topics/gamedev/quorum-godot-devlog.md)
@@ -803,7 +803,7 @@ https://x.com/AnkaHeChen/status/2129458926328639587
 
 - [[ac9-cloth-sim-agent]]: another new cloth sim, as a Blender addon
 - [[omnifabric-garment-to-3d]]: sim-ready garments that need a solver like this
-- [[deformable-gaussian-splats-sim]]: both physics, research
+- [[deformable-gaussian-splats-sim]]: physics sims on deformable objects
 
 ============================================================
 LiquiGen blood flipbooks  (topics/gamedev/liquigen-blood-flipbooks.md)
@@ -888,7 +888,7 @@ https://x.com/majidmanzarpour/status/2129247593888931958
 ## Notes
 - [[ac9-cloth-sim-agent]]: also an agent driving a Tripo-made 3D asset
 - [[claude-blender-samurai-build]]: another AI-built 3D character
-- [[tripo-to-game-ready-character]]: both game-assets, 3d-character
+- [[tripo-to-game-ready-character]]: Tripo pipelines to game-ready characters
 
 ============================================================
 Extract-taste skill  (topics/design/extract-taste-skill.md)
@@ -951,7 +951,7 @@ https://x.com/linusekenstam/status/2129146113840070883?a=1RSiWHPNkvZ5K7GXr04&s=4
 
 - [[nedo-neural-cloth-solver]]: also fast real-time deformable physics on one GPU
 - [[pixel-art-gaussian-splats]]: gaussian splats used for a look
-- [[gameable-splat-character]]: both gaussian-splat
+- [[gameable-splat-character]]: gaussian splats doing more than sitting still
 
 ============================================================
 Blender MCP vs CLI  (topics/ai/blender-mcp-vs-cli.md)
@@ -1027,8 +1027,8 @@ https://x.com/goguma_93/status/2129213680026075566?a=uLgV0TgwTd4P-Q3sUWc&s=46
 - [[omnifabric-garment-to-3d]]: another way to get sim-ready 3D garments
 - [[terzi-photo-to-garments]]: photo to refittable 3D garments
 - [[claude-blender-samurai-build]]: Claude driving Blender for a 3D character
-- [[nedo-neural-cloth-solver]]: both cloth-sim
-- [[smart-outfit-weights-addon]]: both 3d-character, blender
+- [[nedo-neural-cloth-solver]]: cloth simulation, agent vs neural solver
+- [[smart-outfit-weights-addon]]: fitting outfits to characters in Blender
 
 ============================================================
 Prompt history UI  (topics/design/prompt-history-branch-ui.md)
@@ -1135,8 +1135,8 @@ https://x.com/unity3dvfx/status/2126206036075806942?a=FWAMysNd32ZmshGm2xI&s=46
 - [[anyvfx-shader-skill]]: another way to get game VFX
 - [[lastmaglab-top-down-shooter]]: combat game with punchy hit effects
 - [[unreal-november-learning]]: Unreal Engine learning
-- [[liquigen-blood-flipbooks]]: both unreal-engine, vfx
-- [[procedural-impact-frame-vfx]]: both combat, vfx
+- [[liquigen-blood-flipbooks]]: hit feedback VFX in Unreal
+- [[procedural-impact-frame-vfx]]: same anime impact-frame effect, procedural version
 
 ============================================================
 GitHub CD-ROM ad  (topics/business/github-cd-rom-ad.md)
@@ -1223,7 +1223,7 @@ https://x.com/divaagurlxw/status/2128754524705939513?a=LHeSODg0YlsiroCXptQ&s=46
 - [[agents-md-eval-trim]]: a real example of step 5, evals on your own tasks
 - [[cloudflare-computer-agent-sandbox]]: a sandbox for step 4
 - [[agent-secret-swap-proxy]]: least-privilege credentials for agents, step 4
-- [[langchain-persistent-agents-paper]]: both llm, agents
+- [[langchain-persistent-agents-paper]]: how to build long-running agent harnesses
 
 ============================================================
 AGENTS.md eval trim  (topics/ai/agents-md-eval-trim.md)
@@ -1247,7 +1247,7 @@ https://x.com/marcos_placona/status/2128823884699062446?a=iAphCc_3bzemWFwiXJo&s=
 - [[agent-mistakes-to-checks]]: same "if code can check it, code does it" idea, already built into the brain as CHECKS.md
 - [[agent-skill-drift-habits]]: keeping long-lived agent rules lean
 - [[agent-config-sync-setup]]: one shared set of agent rules files
-- [[agent-determinism-techniques]]: both claude-code, agents
+- [[agent-determinism-techniques]]: poteto's ideas: turn agent rules into code
 
 ============================================================
 Shopify skate game  (topics/gamedev/shopify-bfcm-skate-game.md)
@@ -1398,7 +1398,7 @@ https://x.com/zzzzshawn/status/2119398278337073555?a=Qcvq5X3Zx_Z6MIPVy8Y&s=20
 - [[deployment-deck-cards]]: build progress as segmented dot bars on dark cards
 - [[agent-issue-stack-component]]: another UI for showing what a coding agent is doing
 - [[dither-waves-card-transition]]: dark animated UI cards
-- [[uiarc-multi-agent-run]]: both agent-ui, visual-design, ui
+- [[uiarc-multi-agent-run]]: UIs that show agent runs live
 
 ============================================================
 SSH post-quantum check  (topics/tech/ssh-post-quantum-check.md)
@@ -1459,7 +1459,7 @@ https://www.instagram.com/reel/DgdRSM-xiZ5/?gwpx=YjlqZTM5dmUwdWww
 ## Notes
 - [[fiatlux-video-relighting]]: also AI relighting so added or shot elements match the scene's light
 - [[ladybug-vfx-app]]: another AI VFX tool for the edit kit
-- [[systms-pose-comfyui-face-rig]]: both video-generation
+- [[systms-pose-comfyui-face-rig]]: AI tools for video compositing and VFX
 
 ============================================================
 Agent secret-swap proxy  (topics/ai/agent-secret-swap-proxy.md)
@@ -1508,7 +1508,7 @@ https://x.com/machinedelusion/status/2127888722012037334?a=ZNpHM0cOftaLnsv6y8M&s
 - Post (@Machinedelusion): "One photo in. Separate 3D garments out, ready for any body. TERZI from Imperial College builds each piece of clothing as its own mesh and can refit it from size M up to 6XL without simulation. Weights are non-commercial." https://github.com/emirhanbilgic/TERZI
 - [[omnifabric-garment-to-3d]]: same job (photo to 3D clothing), saved a day earlier; TERZI splits garments and refits sizes
 - [[proteus-clothed-human-dataset]]: research on clothed 3D humans
-- [[ac9-cloth-sim-agent]]: both cloth-sim, 3d-character
+- [[ac9-cloth-sim-agent]]: 3D garments made from AI output
 
 ============================================================
 Proteus human dataset  (topics/gamedev/proteus-clothed-human-dataset.md)
@@ -1671,7 +1671,7 @@ https://x.com/unrealengine/status/2127477959271575680?a=SUHregv8jl4MVCRiLoI&s=46
 ## Notes
 - [[metahuman-maker-agent-addon]]: MetaHuman characters made with an agent
 - [[agent-config-sync-setup]]: MCP setup across agents
-- [[tripo-to-game-ready-character]]: both unreal-engine, 3d-character
+- [[tripo-to-game-ready-character]]: getting your own character into Unreal
 
 ============================================================
 OmniFabric garment model  (topics/gamedev/omnifabric-garment-to-3d.md)
@@ -1700,8 +1700,8 @@ https://x.com/djhuang322/status/2127491200546381920
 - [[unreal-november-learning]]: stylized MetaHumans to dress
 - [[terzi-photo-to-garments]]: garment photo to 3D, both research
 - [[proteus-clothed-human-dataset]]: research on clothed 3D characters
-- [[ac9-cloth-sim-agent]]: both cloth-sim, 3d-character
-- [[nedo-neural-cloth-solver]]: both cloth-sim, research
+- [[ac9-cloth-sim-agent]]: garments ready for cloth sim
+- [[nedo-neural-cloth-solver]]: cloth research: garment model and solver
 
 ============================================================
 Deployment deck cards  (topics/design/deployment-deck-cards.md)
@@ -1815,7 +1815,7 @@ https://x.com/akacronos/status/2127502791522316510?a=Illt4V0-DC6G8NDikE0&s=20
 - [[claude-code-agent-tree]]: multi-agent workflow
 - [[agents-md-eval-trim]]: tidy agent config files
 - [[open-model-agent-stack]]: two people's agent setups
-- [[ai-native-enterprise-traits]]: both mcp, agents
+- [[ai-native-enterprise-traits]]: one shared repo of rules across agent tools
 
 ============================================================
 VZN smart project memory  (topics/tech/vzn-smart-project-memory.md)
@@ -1969,7 +1969,7 @@ https://x.com/gokayfem/status/2127102138211876910?a=4qLuKw2TIOAYpsBsWWs&s=46
 ## Notes
 - [[anyvfx-shader-skill]]: same author, also agent + GLSL shader work
 - [[shopify-bfcm-skate-game]]: real-time graphics for the browser
-- [[video-edit-shaders-skill]]: both shader
+- [[video-edit-shaders-skill]]: GLSL shader references to build from
 
 ============================================================
 Delegate crew handoffs  (topics/ai/delegate-crew-handoffs.md)
@@ -2236,7 +2236,7 @@ https://x.com/0xKense1/status/2126061549563326606?a=DJdzoGIGRg8vS_9yNFw&s=20
 - [[claude-blender-samurai-build]]: same Claude-drives-Blender character build with a free repo list (Sverchok is on both)
 - [[blender-mcp-storybook-hero-workflow]]: same trick of giving the cloak/scarf its own bone chain so it swings
 - [[ai-texturing-blender-addon]]: another way to texture in Blender, next to Ucupaint
-- [[smart-outfit-weights-addon]]: both rigging, 3d-character, blender
+- [[smart-outfit-weights-addon]]: rigging loose cloth on a character
 
 ============================================================
 Claude video tools compared  (topics/video-editing/claude-video-tools-compared.md)
@@ -2314,8 +2314,8 @@ https://x.com/semichenkko/status/2125295328861511851?a=vWyTF9Ih9JEiL4LxHR8&s=20
 - [[cascadeur-2026-3-release]]: AI-assisted character animation tool saved the same day
 - [[hollow-warden-blender-repos]]: Claude Code character pipeline in Blender
 - [[blender-mcp-vs-cli]]: Claude scripting Blender with Python
-- [[ac9-cloth-sim-agent]]: both 3d-character, blender
-- [[human-generator-blender-addon]]: both blender, 3d-character
+- [[ac9-cloth-sim-agent]]: Claude driving Blender for characters
+- [[human-generator-blender-addon]]: building a human body in Blender
 
 ============================================================
 Chris Nijhof designer  (topics/design/chris-nijhof-ui-designer.md)
@@ -2401,8 +2401,8 @@ Note: Vfx with ai
 - [[godot-waterfall-texture-array-shader]]: stylised game effect done in a shader
 - [[ladybug-vfx-app]]: another VFX tool to compare against
 - [[glsl-studies-shader-library]]: same author, GLSL shader work
-- [[spell-vfx-pack-threejs]]: both vfx, claude
-- [[video-edit-shaders-skill]]: both shader, vfx
+- [[spell-vfx-pack-threejs]]: real-time web VFX built with code
+- [[video-edit-shaders-skill]]: agent skills that write GLSL shaders
 
 ============================================================
 Agentic toasts UI  (topics/design/agentic-toasts-ui.md)
@@ -2532,7 +2532,7 @@ https://x.com/kotarounogami/status/2125796486147707129?a=pZCTE87Q5ie-3vQmw7k&s=2
 ## Notes
 - [[pixel-art-gaussian-splats]]: Gaussian splats again, there as a pixel-art look
 - [[ladybug-vfx-app]]: another AI VFX trick on real footage
-- [[systms-pose-comfyui-face-rig]]: both comfyui
+- [[systms-pose-comfyui-face-rig]]: ComfyUI turning a filmed person into 3D motion
 
 ============================================================
 Transition plugin idea  (topics/video-editing/transition-plugin-idea.md)
@@ -2594,7 +2594,7 @@ Note: Game art style
 - [[lastmaglab-top-down-shooter]]: another top-down shooter look with chunky props
 - [[pixel-art-gaussian-splats]]: also pixel art that looks 3D
 - [[pixelcore-pixel-skill]]: another pixel-art game skill drawn straight in the browser
-- [[sprite-sheet-spectrogram-prompt]]: both sprites, game-assets, pixel-art
+- [[sprite-sheet-spectrogram-prompt]]: pixel-art sprite tricks for games
 
 ============================================================
 Skillsync skills marketplace  (topics/ai/skillsync-skills-marketplace.md)
@@ -2838,7 +2838,7 @@ https://x.com/joshuajohnsonai/status/2122836076515799287?a=tpNaFMTm4-1G6dSP2vc&s
 ## Notes
 Related: [[blender-mcp-storybook-hero-workflow]] (another agent-driven Blender character workflow).
 - [[unreal-november-learning]]: MetaHumans and agents in Unreal
-- [[human-generator-blender-addon]]: both blender, 3d-character
+- [[human-generator-blender-addon]]: Blender addons that make realistic humans
 
 ============================================================
 Claude video edit  (topics/video-editing/claude-video-edit.md)
@@ -3077,7 +3077,7 @@ https://www.instagram.com/reel/Dfvvp0DtB_W/?exln=MWl0N2VuZXMwZDVkdg==
 ## Notes
 - [[agent-secret-swap-proxy]]: keeping API keys safe
 - [[ssh-post-quantum-check]]: quick security checks
-- [[clouds-against-humanity-wiki]]: both security
+- [[clouds-against-humanity-wiki]]: learning security for things you build
 
 ============================================================
 Unslop UI skill  (topics/design/unslop-ui-skill.md)
@@ -3187,8 +3187,8 @@ https://x.com/JungleSilicon/status/2121782359901212987
 ## Notes
 Related: [[sprite-stacking-pixel-art]] (another way to give pixel art a 3D turn).
 - [[4dgs-single-video-test]]: another gaussian splat test
-- [[deformable-gaussian-splats-sim]]: both gaussian-splat
-- [[gameable-splat-character]]: both gaussian-splat
+- [[deformable-gaussian-splats-sim]]: new things done with gaussian splats
+- [[gameable-splat-character]]: gaussian splats rendered live
 
 ============================================================
 Neural network data viz  (topics/design/neural-network-data-viz.md)
@@ -3866,7 +3866,7 @@ Stm: split any song into vocals, drums, bass and other stems with the Demucs mod
 
 ## Notes
 - Label: [[pxlvzn-label]].
-- [[omnivoice-voice-cloning]]: both audio
+- [[omnivoice-voice-cloning]]: open-source audio models for edits
 
 vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/stm-stem-splitter/AGENTS.md, projects/stm-stem-splitter/log.md
 
@@ -4475,7 +4475,7 @@ A concept bible for a contained detective game: you have one night to find Niko,
 
 ## Notes
 - Part of [[idea-archive-site]].
-- [[quorum-godot-devlog]]: both narrative-game
+- [[quorum-godot-devlog]]: story-driven detective and narrative games
 
 vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/npcs-on-strike-concept/AGENTS.md, projects/npcs-on-strike-concept/log.md
 
@@ -4965,7 +4965,7 @@ try w this link in a new thread'
 - [[unity-bodycam-ik-hands]]: IK-driven arms and hands
 - [[ai-tween-paint-harness]]: AI helping with animation work
 - [[cascadeur-2026-3-release]]: rigging and IK tool
-- [[godot-foot-ik-als]]: both rigging
+- [[godot-foot-ik-als]]: character rigging and IK demos
 
 ============================================================
 Native Swift tip  (topics/tech/native-swift-app-tip.md)
@@ -5019,7 +5019,7 @@ Cool game visual style, art style.
 - Caption: "The barrels have physics now. They're having a blast. The barriers? Still haven't stopped a damn thing except my productivity. (yes they are plastic barriers)" #godotengine #indiegamedev
 - Read via Social Reader (caption + video frames).
 - Related: [[godot-waterfall-texture-array-shader]]
-- [[quorum-godot-devlog]]: both low-poly, godot
+- [[quorum-godot-devlog]]: indie Godot devlogs
 
 ============================================================
 Claude Code agent tree  (topics/ai/claude-code-agent-tree.md)
@@ -5211,7 +5211,7 @@ https://x.com/joncphillips/status/2119849328776819015?a=Z3l5nVctRmqPxIZ0jaM&s=46
 ## Notes
 Related: [[patch-gamedev-platform]] (ships its tools as a CLI and MCP).
 - [[agent-config-sync-setup]]: practical agent tooling tips
-- [[agents-waste-of-time-take]]: both mcp, agents
+- [[agents-waste-of-time-take]]: opposite takes on building for agents
 
 ============================================================
 Roboflow re-ID tool  (topics/ai/roboflow-reid-tool.md)
@@ -5290,7 +5290,7 @@ Add polyfork.dev. It's an open source three js library that can be used. It also
 - Licence: free for commercial use in games, no attribution; free mesh files are CC BY 4.0. Can't resell the .mjs source or HD editions. Paid plans: Pro $15/mo, Lifetime $200.
 - Catalog repo: https://github.com/lucas-martinic/polyfork-catalog
 - Related: [[patch-gamedev-platform]]
-- [[quorum-godot-devlog]]: both low-poly
+- [[quorum-godot-devlog]]: low-poly 3D for indie games
 
 ============================================================
 Patch gamedev tool  (topics/gamedev/patch-gamedev-platform.md)
@@ -5548,7 +5548,7 @@ found this cool sprites database for games i build
 
 ## Notes
 - [[sprite-stacking-pixel-art]]: pixel-art sprites
-- [[sprite-sheet-spectrogram-prompt]]: both sprites, game-assets, pixel-art
+- [[sprite-sheet-spectrogram-prompt]]: ways to get pixel-art sprites
 
 ============================================================
 MyCountryMogsYours game  (topics/gamedev/my-country-mogs-yours.md)
