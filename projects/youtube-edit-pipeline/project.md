@@ -1,8 +1,8 @@
 ---
 title: YouTube edit pipeline
 type: tool
-topic: video-editing
-tags: [own-project]
+topic: youtube
+tags: [own-project, youtube]
 kind: project
 why: one shared YouTube folder, edit rulebook, tactile asset pack and sound library so every video for both channels is built the same way
 state: in progress
