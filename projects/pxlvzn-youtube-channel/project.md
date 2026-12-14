@@ -1,8 +1,8 @@
 ---
 title: pxlvzn YouTube channel
 type: concept
-topic: video-editing
-tags: [own-project]
+topic: youtube
+tags: [own-project, youtube]
 kind: project
 why: my own YouTube channel about AI and what you can build with AI, in a Fireship / BigBoxSWE style
 state: in progress
