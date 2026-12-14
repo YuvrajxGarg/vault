@@ -1,8 +1,8 @@
 ---
 title: Archive Zero YouTube channel
 type: concept
-topic: video-editing
-tags: [own-project]
+topic: youtube
+tags: [own-project, youtube]
 kind: project
 why: my Indian history YouTube channel ('India Explained'), Epic History-style painted storytelling made tactile
 state: in progress
