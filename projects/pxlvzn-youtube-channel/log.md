@@ -2,6 +2,17 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-15 · Ep 3 thumbnails v1
+
+**Status:** 8 first-pass Hall of Shame thumbnails made with GPT Image (Fireship thumbs as refs), metadata stripped, waiting on his pick.
+**Learned**
+- Researching YouTube search results ranked by views works well. Top "rogue agent" thumbs use 2-3 words about the consequence (deleted everything, all gone, got out), red on the bad word, and one symbol (database, timer, confession, cracked box).
+- Generated PNGs carry an hf-job-id chunk and C2PA; re-encode with ffmpeg -map_metadata -1.
+**Mistakes and fixes**
+- GPT Image put a real brand logo on the wrong story (OpenAI logo on the Replit quote). Check every logo before delivery.
+**Next**
+- He picks favourites; fix the logo on IT CONFESSED; iterate on the winners.
+
 ## 2026-12-15 · Channel launch, eps 1-3
 
 **Status:** Ep 1 (Stack Overflow funeral rant) cut through v4 with the rip.pxlvzn.in graveyard site live; ep 2 (xQc vibe-codes Roblox with Claude swarms) cut through v3 plus thumbnails and Shorts; ep 3 (AI Agent Hall of Shame, top-8 countdown, ~8 min) v1 delivered and reviewed, v2 in progress. Banner and logo rebuilt in code.
