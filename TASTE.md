@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 195 entries, 101 with style notes. Rebuilt on every filing._
+_From 199 entries, 101 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -138,11 +138,11 @@ _From 195 entries, 101 with style notes. Rebuilt on every filing._
 - `thought`: 3
 - `todo`: 6
 - `org`: 3
-- `project`: 41
+- `project`: 45
 
 ### Top tags
 
-#own-project (42), #agents (37), #inspiration (33), #open-source (33), #to-try (33), #claude (24), #ui (22), #reference (21), #visual-design (20), #desktop-app (18), #3d-character (17), #mcp (17), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #video-generation (11), #claude-code (10)
+#own-project (46), #agents (37), #inspiration (33), #open-source (33), #to-try (33), #claude (24), #ui (22), #reference (21), #visual-design (20), #desktop-app (18), #3d-character (17), #mcp (17), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #video-generation (11), #claude-code (10)
 
 ### Style notes and where they come from
 

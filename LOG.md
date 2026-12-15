@@ -1513,3 +1513,54 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 ## [2026-12-12 08:43] suggest | suggest: 3 build ideas for 2026-12-12 · b6cfece
 
 ## [2026-12-13 08:43] suggest | suggest: 2 build ideas for 2026-12-13 · 53cced4
+
+## [2026-12-13 09:45] lint | links: weekly check · 58eeddc
+- M concepts/agent-ui.md
+- A concepts/vfx-and-shaders.md
+- M topics/ai/agent-config-sync-setup.md
+- M topics/ai/agent-harness-roadmap.md
+- M topics/ai/agents-md-eval-trim.md
+- M topics/ai/ship-mcp-server-tip.md
+- … 26 more files
+
+## [2026-12-14 08:43] suggest | suggest: 2 build ideas for 2026-12-14 · e732573
+
+## [2026-12-15 00:38] project | log: pxlvzn YouTube channel 2026-12-15 (from chat) · e2acea3
+- A projects/pxlvzn-youtube-channel/AGENTS.md
+- A projects/pxlvzn-youtube-channel/log.md
+- A projects/pxlvzn-youtube-channel/project.md
+
+## [2026-12-15 00:38] project | log: Archive Zero YouTube channel 2026-12-15 (from chat) · d7d6631
+- A projects/archive-zero-youtube-channel/AGENTS.md
+- A projects/archive-zero-youtube-channel/log.md
+- A projects/archive-zero-youtube-channel/project.md
+
+## [2026-12-15 00:39] project | log: YouTube edit pipeline 2026-12-15 (from chat) · c119789
+- A projects/youtube-edit-pipeline/AGENTS.md
+- A projects/youtube-edit-pipeline/log.md
+- A projects/youtube-edit-pipeline/project.md
+
+## [2026-12-15 00:39] ingest | add: projects/pxlvzn-youtube-channel/checks.md · checks: pxlvzn-youtube-channel 2026-12-14 (via brain FS) · d22f452
+- A projects/pxlvzn-youtube-channel/checks.md
+
+## [2026-12-15 00:39] edit | edit: projects/pxlvzn-youtube-channel/checks.md · checks: drop single-sighting row (via brain FS) · 2507831
+- M projects/pxlvzn-youtube-channel/checks.md
+
+## [2026-12-15 01:59] edit | edit: projects/pxlvzn-youtube-channel/project.md · pxlvzn channel: category youtube (via brain FS) · 567706f
+- M projects/pxlvzn-youtube-channel/project.md
+
+## [2026-12-15 01:59] edit | edit: projects/archive-zero-youtube-channel/project.md · Archive Zero channel: category youtube (via brain FS) · 450d290
+- M projects/archive-zero-youtube-channel/project.md
+
+## [2026-12-15 01:59] edit | edit: projects/youtube-edit-pipeline/project.md · YouTube edit pipeline: category youtube (via brain FS) · 308bf46
+- M projects/youtube-edit-pipeline/project.md
+
+## [2026-12-15 08:43] suggest | suggest: 2 build ideas for 2026-12-15 · e502490
+
+## [2026-12-15 11:58] project | log: pxlvzn-youtube-channel 2026-12-15 (from chat) · da619c9
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-15 15:52] project | log: playthemargin YouTube channel 2026-12-15 (from chat) · bd5908f
+- A projects/playthemargin-youtube-channel/AGENTS.md
+- A projects/playthemargin-youtube-channel/log.md
+- A projects/playthemargin-youtube-channel/project.md

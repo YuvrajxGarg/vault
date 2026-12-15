@@ -36,6 +36,10 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [pxlvzn YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/pxlvzn-youtube-channel/project.md): `project` · youtube · my own YouTube channel about AI and what you can build with AI, in a Fireship / BigBoxSWE style
+- [playthemargin YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/playthemargin-youtube-channel/project.md): `project` · youtube · my football YouTube channel: video essays on clubs and the game, in the style of The Football Realm and PedTalksSports
+- [YouTube edit pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/youtube-edit-pipeline/project.md): `project` · youtube · one shared YouTube folder, edit rulebook, tactile asset pack and sound library so every video for both channels is built the same way
+- [Archive Zero YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/archive-zero-youtube-channel/project.md): `project` · youtube · my Indian history YouTube channel ('India Explained'), Epic History-style painted storytelling made tactile
 - [Video edit shaders](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/video-editing/video-edit-shaders-skill.md): `tool` · video-editing · edit any video with shaders, no AI video model
 - [Sprite and sound prompt](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/sprite-sheet-spectrogram-prompt.md): `technique` · gamedev · one image prompt gives a looping sprite animation plus time-matched sound for it
 - [UIArc multi-agent run](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/design/uiarc-multi-agent-run.md): `library` · design · one lead agent plans, four subagents build, shown live as a UI

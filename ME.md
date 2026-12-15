@@ -54,19 +54,19 @@ _Last curated: 2026-12-08, from 185 notes (105 added since the last read on 2026
 
 ## Stats (generated)
 
-_Rebuilt on every filing from 195 notes._
+_Rebuilt on every filing from 199 notes._
 
 | | |
 |---|---|
-| Notes saved | 195 |
-| Active days | 26 (2026-11-09 to 2026-12-11) |
-| Average per active day | 7.5 |
-| Current streak | 16 days |
+| Notes saved | 199 |
+| Active days | 27 (2026-11-09 to 2026-12-15) |
+| Average per active day | 7.4 |
+| Current streak | 1 day |
 | Longest streak | 16 days |
-| Notes with his own comment | 69 (35%) |
+| Notes with his own comment | 69 (34%) |
 | Open ideas and to-dos | 8 |
 | Tagged to-try | 33 |
-| Marked read or done | 47 of 195 |
+| Marked read or done | 47 of 199 |
 
 ### Saves per day
 
@@ -97,6 +97,7 @@ _Rebuilt on every filing from 195 notes._
 2026-12-09  ██ 4
 2026-12-10  █ 1
 2026-12-11  █ 1
+2026-12-15  ██ 4
 ```
 
 ### By topic
@@ -109,6 +110,7 @@ tech          ███ 25
 video-editing ██ 19
 revolio       ██ 16
 animation     █ 13
+youtube       █ 4
 business      █ 3
 learning      █ 2
 productivity  █ 1
@@ -131,7 +133,7 @@ idea          █ 3
 thought       █ 3
 todo          █ 6
 org           █ 3
-project       ████ 41
+project       █████ 45
 ```
 
 ### Where it comes from
@@ -139,8 +141,8 @@ project       ████ 41
 ```
 x             █████████ 92
 web           ██████ 59
+own words     ██ 21
 instagram     ██ 21
-own words     ██ 17
 github        █ 6
 ```
 
