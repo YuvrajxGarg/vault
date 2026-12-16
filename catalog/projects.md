@@ -46,7 +46,6 @@ PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and 
 - **Made for:** my own YouTube channel about AI and what you can build with AI, in a Fireship / BigBoxSWE style
 - **Stack:** html, playwright, ffmpeg, elevenlabs, whisper, epidemic-sound, higgsfield, threejs, vercel, supabase
 - **Repo:** private
-- **Next:** He picks favourites; fix the logo on IT CONFESSED; iterate on the winners.
 - **Vault docs:** [AGENTS.md](../projects/pxlvzn-youtube-channel/AGENTS.md), [checks.md](../projects/pxlvzn-youtube-channel/checks.md), [log.md](../projects/pxlvzn-youtube-channel/log.md)
 - **Tags:** #own-project #youtube
 

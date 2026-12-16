@@ -1571,3 +1571,37 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M projects/.sync/mac.json
 
 ## [2026-12-16 08:43] suggest | suggest: 2 build ideas for 2026-12-16 · d331425
+
+## [2026-12-16 09:05] ingest | add: Astra keyframe animation · 5be60f2
+- M ME.md
+- M TASTE.md
+- M concepts/3d-character-pipeline.md
+- A topics/animation/astra-keyframe-animation-mcp.jpg
+- A topics/animation/astra-keyframe-animation-mcp.md
+- M topics/animation/blender-mcp-storybook-hero-workflow.md
+- … 2 more files
+
+## [2026-12-16 09:59] project | log: pxlvzn-youtube-channel 2026-12-16 (from chat) · 880cd18
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-16 12:47] project | log: pxlvzn-youtube-channel 2026-12-16 (from chat) · 775e866
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-16 13:51] edit | edit: setup site links a demo brain, not the real one · e344ca8
+
+## [2026-12-16 13:51] edit | edit: build the demo brain (tools/demo-brain/build) [deploy] · cc1ca42
+
+## [2026-12-16 13:51] project | log: pxlvzn-youtube-channel 2026-12-16 (from chat) · ec8c390
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-16 13:54] edit | edit: setup site and demo brain rebuild when their folder changed since the last deploy · e435750
+
+## [2026-12-16 13:54] edit | edit: demo brain log shows the demo's own history · 82cfaf4
+
+## [2026-12-16 13:56] edit | edit: setup site and demo brain build when the last deployed commit isn't in the clone · 1d02bf4
+
+## [2026-12-16 17:27] project | log: pxlvzn-youtube-channel 2026-12-16 (from chat) · 72e38cb
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-16 17:34] project | log: pxlvzn-youtube-channel 2026-12-16 (from chat) · 3c86fba
+- M projects/pxlvzn-youtube-channel/log.md
