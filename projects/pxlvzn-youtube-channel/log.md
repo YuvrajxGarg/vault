@@ -2,6 +2,21 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-16 · Second brain video thumbnails v1
+
+**Status:** 8 thumbnail options made for the "do second brains actually work" video, cleaned of AI metadata, waiting on his pick.
+
+**Learned**
+- Scraped ~150 second-brain videos by views: skeptic videos do well (cringe/backend/"is a lie" 100k-530k), but their thumbs all repeat the Obsidian + Claude logo with a red X. A real face next to the glowing graph is the open lane.
+- Real-face ties that are true: Karpathy (his LLM wiki started the wave, and he said it works at small scale); the Pepe Silvia corkboard meme maps to the node graph.
+- GPT Image 2.6 with a Fireship thumb as image 1 plus a real interview thumb as image 2 keeps the layout and the likeness in one pass.
+
+**Taste**
+- Copy is 1-3 words that land a joke or a stake the title doesn't say (PRETTY GRAVEYARD, 4 AGENTS. 1 TOMATO.).
+
+**Next**
+- He picks 2-3 for A/B; pair each with a title that doesn't repeat it.
+
 ## 2026-12-16 · Second brains video v1 cut
 
 **Status:** First cut of "do second brains actually work" rendered (7:08, 1080p). The cursor-driven tactile edit uses demo-brain recordings and real research. The Premiere/AE package comes after the cut is locked.
