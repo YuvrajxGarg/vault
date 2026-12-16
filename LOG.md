@@ -1600,6 +1600,9 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 
 ## [2026-12-16 13:56] edit | edit: setup site and demo brain build when the last deployed commit isn't in the clone · 1d02bf4
 
+## [2026-12-16 16:00] sync | sync: vault from mac (pxlvzn-youtube-channel): 1 pull · e619506
+- M projects/.sync/mac.json
+
 ## [2026-12-16 17:27] project | log: pxlvzn-youtube-channel 2026-12-16 (from chat) · 72e38cb
 - M projects/pxlvzn-youtube-channel/log.md
 

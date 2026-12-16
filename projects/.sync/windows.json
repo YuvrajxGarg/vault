@@ -16,6 +16,21 @@
    "from": "repo",
    "at": "2026-11-26"
   },
+  "projects/archive-zero-youtube-channel/AGENTS.md": {
+   "hash": "0bba010e77354a24",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/archive-zero-youtube-channel/log.md": {
+   "hash": "d8e4313314ffb70c",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/archive-zero-youtube-channel/project.md": {
+   "hash": "140a64fd6d9b3009",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
   "projects/bonk-court-game/AGENTS.md": {
    "hash": "34bdc7063cc73e34",
    "from": "repo",
@@ -236,6 +251,21 @@
    "from": "repo",
    "at": "2026-12-08"
   },
+  "projects/playthemargin-youtube-channel/AGENTS.md": {
+   "hash": "61e8b387859da8fe",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/playthemargin-youtube-channel/log.md": {
+   "hash": "0f8e83e2863da98d",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/playthemargin-youtube-channel/project.md": {
+   "hash": "5b0211730245e98f",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
   "projects/punchline-party-game/AGENTS.md": {
    "hash": "2e10580e56bf8434",
    "from": "repo",
@@ -280,6 +310,26 @@
    "hash": "6c26af648e291732",
    "from": "repo",
    "at": "2026-12-08"
+  },
+  "projects/pxlvzn-youtube-channel/AGENTS.md": {
+   "hash": "d709a5a1d65008e9",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/pxlvzn-youtube-channel/checks.md": {
+   "hash": "79e878303ddb1914",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/pxlvzn-youtube-channel/log.md": {
+   "hash": "8c4a8d5b481b249b",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/pxlvzn-youtube-channel/project.md": {
+   "hash": "31a18b8ca4eb0a31",
+   "from": "repo",
+   "at": "2026-12-16"
   },
   "projects/revolio-labs-app/project.md": {
    "hash": "2b27e91f15b8e678",
@@ -520,6 +570,21 @@
    "hash": "03509478530067f2",
    "from": "repo",
    "at": "2026-12-08"
+  },
+  "projects/youtube-edit-pipeline/AGENTS.md": {
+   "hash": "6d92a61fa9ff0440",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/youtube-edit-pipeline/log.md": {
+   "hash": "bad8955c57b2bacf",
+   "from": "repo",
+   "at": "2026-12-16"
+  },
+  "projects/youtube-edit-pipeline/project.md": {
+   "hash": "0f12122df7a4001a",
+   "from": "repo",
+   "at": "2026-12-16"
   }
  }
 }
