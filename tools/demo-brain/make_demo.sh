@@ -40,7 +40,7 @@ v = json.load(open("vercel.json"))
 # notes are prebuilt here (build_index would read the parent repo's git log), so the
 # Vercel build only makes the graph data; rebuild only when this folder changed since the last deploy; no previews
 v["buildCommand"] = "node scripts/build_graph.mjs"
-v["ignoreCommand"] = "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- ."
+v["ignoreCommand"] = '[ -n "$VERCEL_GIT_PREVIOUS_SHA" ] && git cat-file -e "$VERCEL_GIT_PREVIOUS_SHA" 2>/dev/null && git diff --quiet "$VERCEL_GIT_PREVIOUS_SHA" HEAD -- . || exit 1'  # builds when unsure
 v["git"] = {"deploymentEnabled": {"*": False, "main": True}}
 json.dump(v, open("vercel.json", "w"), indent=2)
 PY
