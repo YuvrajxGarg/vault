@@ -3,7 +3,7 @@ title: 3D character pipeline
 about: getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender
 match: [3d-character, rigging, cloth-sim]
 added: 2026-12-08
-synthesized: 2026-12-08
+synthesized: 2026-12-16
 ---
 
 ## Overview
@@ -34,7 +34,8 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
   small hardware ([[nedo-neural-cloth-solver]]).
 - **Animate:** retarget mocap across very different proportions with FK and root fixes
   ([[toyxyz-blender-retargeter]]), physics-assisted keys and text-to-motion
-  ([[cascadeur-2026-3-release]]), lip sync from a voice file ([[mhfrt-lip-sync-addon]]); in engine,
+  ([[cascadeur-2026-3-release]]), an agent keying a rigged character pose by pose over MCP
+  ([[astra-keyframe-animation-mcp]]), lip sync from a voice file ([[mhfrt-lip-sync-addon]]); in engine,
   foot IK and IK-only first-person hands ([[godot-foot-ik-als]], [[unity-bodycam-ik-hands]]).
 - **Unreal route:** MetaHumans from photos, agent-driven ([[metahuman-maker-agent-addon]]);
   Epic's free stylized MetaHuman and MCP tutorials ([[unreal-november-learning]]).
@@ -49,10 +50,11 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_23 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
+_24 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Techniques and advice
 
+- [[astra-keyframe-animation-mcp]] Astra keyframe animation: an AI model (Astra 6.3) posing a rigged character and setting keyframes on its own through an MCP connection t…
 - [[tripo-to-game-ready-character]] Tripo game-ready character: a pro workflow from one concept image to a game-ready Unreal character, with Claude doing the retopology wrap
 - [[godot-foot-ik-als]] Godot foot IK: feet that plant on slopes and steps in Godot, for a 3D character controller
 - [[gemini-tripo-character-pipeline]] Gemini Tripo characters: an AI pipeline that turns out a whole lineup of styled 3D game characters, with Gemini driving the Tripo MCP

@@ -42,3 +42,4 @@ https://x.com/rewind02/status/2119821740058546282?a=4tYjy-hUHaGuRBuPsQw&s=20
 - [[cascadeur-2026-3-release]]: animating rigged 3D characters
 - [[claude-blender-samurai-build]]: Claude building a character in Blender
 - [[hollow-warden-blender-repos]]: Claude rigging a character in Blender
+- [[astra-keyframe-animation-mcp]]: both rigging, mcp, 3d-character

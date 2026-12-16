@@ -16,7 +16,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 Synthesis pages that tie many notes together under one theme, with links to each note. Read one for the big picture; use search or the notes themselves for precise facts.
 
-- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (23 notes)
+- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (24 notes)
 - [Agent reliability](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-reliability.md): what makes AI agents dependable, from code checks to model routing and shared config (13 notes)
 - [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (10 notes)
 - [AI video generation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/ai-video-generation.md): making and fixing video with AI models, from prompting and relighting to upscaling and compositing (11 notes)
@@ -36,6 +36,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [Astra keyframe animation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/animation/astra-keyframe-animation-mcp.md): `technique` · animation · an AI model (Astra 6.3) posing a rigged character and setting keyframes on its own through an MCP connection to a 3D app
 - [pxlvzn YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/pxlvzn-youtube-channel/project.md): `project` · youtube · my own YouTube channel about AI and what you can build with AI, in a Fireship / BigBoxSWE style
 - [playthemargin YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/playthemargin-youtube-channel/project.md): `project` · youtube · my football YouTube channel: video essays on clubs and the game, in the style of The Football Realm and PedTalksSports
 - [YouTube edit pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/youtube-edit-pipeline/project.md): `project` · youtube · one shared YouTube folder, edit rulebook, tactile asset pack and sound library so every video for both channels is built the same way

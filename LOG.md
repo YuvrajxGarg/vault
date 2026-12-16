@@ -1564,3 +1564,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - A projects/playthemargin-youtube-channel/AGENTS.md
 - A projects/playthemargin-youtube-channel/log.md
 - A projects/playthemargin-youtube-channel/project.md
+
+## [2026-12-15 21:30] sync | sync: vault from mac (archive-zero-youtube-channel, playthemargin-youtube-channel, pxlvzn-youtube-channel, youtube-edit-pipeline): 13 pull · ebe7fa7
+- M ME.md
+- M TASTE.md
+- M projects/.sync/mac.json
+
+## [2026-12-16 08:43] suggest | suggest: 2 build ideas for 2026-12-16 · d331425

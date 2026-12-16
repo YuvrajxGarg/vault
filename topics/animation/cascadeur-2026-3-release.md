@@ -26,3 +26,4 @@ https://x.com/EugeneDyabin/status/2125937757151285478?a=yTzg4f-m_aBKUJ8bC50&s=20
 - [[toyxyz-blender-retargeter]]: another tool for getting mocap onto characters
 - [[procedural-arm-rig-demo]]: IK rigging, like Cascadeur's new IK chains
 - [[claude-blender-samurai-build]]: rigged character ready to animate
+- [[astra-keyframe-animation-mcp]]: both rigging, mcp, 3d-character

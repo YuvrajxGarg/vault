@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 199 entries, 101 with style notes. Rebuilt on every filing._
+_From 200 entries, 102 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -132,7 +132,7 @@ _From 199 entries, 101 with style notes. Rebuilt on every filing._
 - `website-ref`: 7
 - `game-ref`: 4
 - `tool`: 37
-- `technique`: 46
+- `technique`: 47
 - `advice`: 10
 - `idea`: 3
 - `thought`: 3
@@ -142,7 +142,7 @@ _From 199 entries, 101 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (46), #agents (37), #inspiration (33), #open-source (33), #to-try (33), #claude (24), #ui (22), #reference (21), #visual-design (20), #desktop-app (18), #3d-character (17), #mcp (17), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #video-generation (11), #claude-code (10)
+#own-project (46), #agents (38), #inspiration (33), #open-source (33), #to-try (33), #claude (24), #ui (22), #reference (21), #visual-design (20), #3d-character (18), #desktop-app (18), #mcp (18), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #rigging (11), #video-generation (11)
 
 ### Style notes and where they come from
 
@@ -228,6 +228,7 @@ _From 199 entries, 101 with style notes. Rebuilt on every filing._
 - **cream paper card with torn edges**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **cream paper cards on yellow grid paper**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **cream paper editorial**: [PEAKD game](topics/revolio/peakd-game.md)
+- **dark 3d viewport with grid floor**: [Astra keyframe animation](topics/animation/astra-keyframe-animation-mcp.md)
 - **dark card ui**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **dark compact utility card**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **dark grey blender viewport grid**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
@@ -364,6 +365,7 @@ _From 199 entries, 101 with style notes. Rebuilt on every filing._
 - **one flat pastel colour per character**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
 - **one-hue monochrome palettes**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
 - **orange and blue palette**: [Captcha launch film](topics/design/captcha-launch-film.md)
+- **orange skeleton overlay on clay mannequin**: [Astra keyframe animation](topics/animation/astra-keyframe-animation-mcp.md)
 - **painted 2d backgrounds**: [AI tween harness](topics/animation/ai-tween-paint-harness.md)
 - **painterly brushstroke leaves**: [Blender painterly leaf shader](topics/gamedev/blender-painterly-leaf-shader.md)
 - **painterly brushwork**: [Claude code paintings](topics/ai/claude-code-paintings.md)
@@ -390,12 +392,14 @@ _From 199 entries, 101 with style notes. Rebuilt on every filing._
 - **pop-up papercraft diorama**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **poster typography**: [SLANGDAQ game](topics/revolio/slangdaq-game.md)
 - **practical fluorescent hallway light**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
+- **primary colour blockout cubes**: [Astra keyframe animation](topics/animation/astra-keyframe-animation-mcp.md)
 - **printed cardstock with folk-art patterns**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **procedural bare trees**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **property inspector side panel**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **puffy cartoon clouds**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **radial speed streaks**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
+- **radial tool menu**: [Astra keyframe animation](topics/animation/astra-keyframe-animation-mcp.md)
 - **rainbow contact heatmap**: [Deformable splats sim](topics/gamedev/deformable-gaussian-splats-sim.md)
 - **rainbow halftone dither wave**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **real lens bokeh**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
