@@ -1,0 +1,57 @@
+# Sam's second brain
+
+> Personal knowledge base and taste profile of Sam Garg, a video editor and builder at Revolio Media (Mumbai) who makes games, desktop apps and AI tools, many of them shipped (see catalog/projects.md). Every link, reference, library, tool and idea he saves is one markdown note with YAML frontmatter. Use it to personalise your answers: match his visual taste, prefer the libraries and tools he has saved, and build on his own ideas.
+
+Read TASTE.md first for the gist, then the catalog for what you need. Live graph: https://make-your-brain-demo.vercel.app. MCP server (get_taste_profile, search, fetch, list_notes, get_catalog, recall_ideas, get_checks): https://make-your-brain-demo.vercel.app/mcp
+
+## Start here
+
+- [AGENTS.md](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/AGENTS.md): how the repo is laid out, what each field means, how to use it
+- [TASTE.md](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/TASTE.md): his taste profile (visual style, games, stack) with evidence
+- [CHECKS.md](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/CHECKS.md): mistakes agents made for him, each with the check that stops it. Read before working
+- [IDEAS.md](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/IDEAS.md): his own ideas and to-dos by stage, to call back
+- [llms-full.txt](https://make-your-brain-demo.vercel.app/llms-full.txt): every note in one file
+
+## Concept pages
+
+Synthesis pages that tie many notes together under one theme, with links to each note. Read one for the big picture; use search or the notes themselves for precise facts.
+
+- [Pixel game look](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/concepts/pixel-game-look.md): how Sam's small games get their look, from palettes to game feel (0 notes)
+
+## Catalogs
+
+- [Libraries, design systems and asset sources](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/libraries.md): Code, components and assets Sam wants to build with. Reach for these first.
+- [Style references](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/style-refs.md): Visual, website and game references that show Sam's taste. `style` lists what to take from each.
+- [Tools and apps](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/tools.md): Apps and services he has saved to use or benchmark against.
+- [Techniques and advice](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/techniques.md): Workflows, how-tos and tips he wants to reuse.
+- [Ideas, thoughts and to-dos](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/ideas.md): His own ideas, thoughts and open to-dos.
+- [Answers filed back](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/answers.md): Questions he asked an AI about his own notes, with the answer filed back as a note and the notes it drew on.
+- [His projects and companies](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/projects.md): Things Sam has built himself (games, apps, tools, sites) and the companies he works in. Use them as context: his real stack, his shipped looks, and what already exists before suggesting something new.
+- [Asset library](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/catalog/kit.md): what he uses on shoots, edits and game builds (LUTs, sound, VFX, motion, 3D, 2D), by area
+
+## Notes
+
+- [Morning walk ideas](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/life/morning-walk-ideas.md): `thought` · life · best ideas come on walks
+- [Juice it talk](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/gamedev/juice-it-or-lose-it.md): `advice` · gamedev · screen shake and squash make it feel alive
+- [Indie budget sheet](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/finance/indie-budget-sheet.md): `todo` · finance · know what a jam game actually costs
+- [Tiny island game](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/gamedev/tiny-island-game.md): `project` · gamedev · a cozy 10 minute game about fixing up an island
+- [Freelance rate card](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/business/freelance-rate-card.md): `idea` · business · stop guessing prices on every email
+- [Three.js library](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/tech/threejs-starter.md): `library` · tech · want a spinning 3D logo on the site
+- [Portfolio site rebuild](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/business/portfolio-site-rebuild.md): `idea` · business · the current site is from 2022 and it shows
+- [Standing desk setup](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/health/standing-desk-setup.md): `advice` · health · back hurts after long edits
+- [GSAP scroll animations](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/tech/gsap-scroll-animations.md): `library` · tech · scroll stuff for the portfolio
+- [Tailwind CSS](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/tech/tailwind-ui-patterns.md): `library` · tech · default for quick sites
+- [Figma auto layout](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/design/figma-auto-layout-tricks.md): `technique` · design · I always forget how wrap works
+- [Weekly review habit](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/productivity/weekly-review-habit.md): `todo` · productivity · so ideas don't rot in the inbox
+- [PICO-8 palette limits](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/design/pico8-palette-limits.md): `advice` · design · constraints make it look finished
+- [Constraints quote](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/learning/constraints-quote.md): `advice` · learning · reminder when I overthink
+- [Sunset pixel palette](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/design/sunset-pixel-palette.md): `style-ref` · design · this orange to purple fade is the look I want
+- [Blender donut course](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/learning/blender-donut-course.md): `technique` · learning · finally learn blender properly
+- [Lospec palette list](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/design/lospec-palette-list.md): `asset-source` · design · palettes for the next jam game
+- [Excalidraw whiteboard](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/productivity/excalidraw-whiteboard.md): `tool` · productivity · hand-drawn diagrams for planning
+- [Obsidian app](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/productivity/obsidian-app.md): `tool` · productivity · opens the same folder as a graph
+- [Kenney asset packs](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/gamedev/kenney-asset-packs.md): `asset-source` · gamedev · placeholder art that already looks good
+- [Godot engine](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/gamedev/godot-engine.md): `tool` · gamedev · free engine for the jam
+- [Prompting guide](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/ai/prompting-guide.md): `technique` · ai · how to write clearer asks
+- [Claude projects](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/ai/claude-projects.md): `tool` · ai · where my brain chats live
+- [Agent memory thought](https://raw.githubusercontent.com/YuvrajxGarg/brain/main/topics/ai/agent-memory-thought.md): `thought` · ai · my notes should be the memory

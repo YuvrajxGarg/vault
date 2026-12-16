@@ -1,0 +1,7 @@
+{
+  "name": "social-reader-local",
+  "owner": { "name": "Sam Garg" },
+  "plugins": [
+    { "name": "social-reader", "source": "./", "description": "Read tweets, threads and Instagram reels from links." }
+  ]
+}
