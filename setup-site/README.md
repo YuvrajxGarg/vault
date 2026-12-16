@@ -7,6 +7,8 @@ VS Code, Codex, Gemini CLI, Windsurf) and guides for the extras.
 
 - Static: `index.html`, `style.css`, `app.js`. No build. Deployed by its own Vercel project
   (`brain-setup`, root directory `setup-site/`), which only rebuilds when this folder changes.
+- "See a demo brain" and "Try the demo" use the made-up demo brain (`tools/demo-brain`,
+  make-your-brain-demo.vercel.app). Never link the real brain (its repo or site) from here.
 - Never put keys, tokens, the friends Social Reader link or anyone's notes here: the site
   is public. Visitors' links and passwords stay in their browser (localStorage / memory).
 - MCP setup steps change often; re-check each app's docs when you edit the AGENTS list in

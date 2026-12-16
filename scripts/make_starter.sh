@@ -17,7 +17,7 @@ for d in topics/*/; do find "$d" -mindepth 1 -delete; touch "$d.gitkeep"; done
 # personal categories go; keep the starter topics plus gamedev
 for t in revolio video-editing animation; do rm -rf "topics/$t"; done
 find inbox -mindepth 1 ! -name .gitkeep -delete 2>/dev/null || true; touch inbox/.gitkeep
-rm -rf projects .archive catalog setup-site
+rm -rf projects .archive catalog setup-site tools/demo-brain
 mkdir -p projects && touch projects/.gitkeep
 find concepts -name '*.md' ! -name README.md -delete
 find canvases -name '*.canvas' -delete; touch canvases/.gitkeep

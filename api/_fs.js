@@ -19,13 +19,18 @@ const SITE = "https://vault.pxlvzn.in";
 
 // What the file system shows: the notes, project docs and rules, not the site's code.
 const TEXT_EXT = /\.(md|canvas|json|jsonl|txt)$/i;
-const HIDDEN = /^(api|scripts|site|node_modules|tools\/(quick-capture|social-reader|device-capture\/(mac|windows)))\/|(^|\/)\.|^(vercel\.json|package(-lock)?\.json|llms-full\.txt)$/;
+const HIDDEN = /^(api|scripts|site|node_modules|tools\/(quick-capture|social-reader|demo-brain|device-capture\/(mac|windows)))\/|(^|\/)\.|^(vercel\.json|package(-lock)?\.json|llms-full\.txt)$/;
 const visible = (p) => TEXT_EXT.test(p) && !HIDDEN.test(p);
 const MAX_READ = 400; // lines per read_file call
 
 // ---------- sources ----------
 
+// BRAIN_SNAPSHOT_ONLY=1 (the demo brain, tools/demo-brain): no repo behind it, so every read
+// comes from this deployment's own data/files.json.
+const SNAPSHOT_ONLY = !!process.env.BRAIN_SNAPSHOT_ONLY;
+
 async function gh(url, raw = false) {
+  if (SNAPSHOT_ONLY) throw Object.assign(new Error("snapshot only"), { status: 404 });
   const headers = { "User-Agent": "second-brain-fs", "X-GitHub-Api-Version": "2022-11-28", Accept: raw ? "application/vnd.github.raw" : "application/vnd.github+json" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   const r = await fetch(`${API}/${REPO_PATH}${url}`, { headers });
@@ -42,7 +47,7 @@ let snap = { at: 0, data: null };
 async function snapshot(req) {
   if (snap.data && Date.now() - snap.at < 60_000) return snap.data;
   const host = req.headers["x-forwarded-host"] || req.headers.host;
-  for (const u of [host && `https://${host}/data/files.json`, `${SITE}/data/files.json`].filter(Boolean)) {
+  for (const u of [host && `https://${host}/data/files.json`, !SNAPSHOT_ONLY && `${SITE}/data/files.json`].filter(Boolean)) {
     try {
       const r = await fetch(u);
       if (r.ok) return (snap = { at: Date.now(), data: await r.json() }).data;

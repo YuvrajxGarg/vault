@@ -5,7 +5,7 @@
 
 // ---------------------------------------------------------------- config
 const STARTER = "https://github.com/YuvrajxGarg/brain"; // clean engine, no notes (built by scripts/make_starter.sh)
-const DEMO_BRAIN = "vault.pxlvzn.in"; // Yuvraj's own brain: public and read-only, nice to try
+const DEMO_BRAIN = "make-your-brain-demo.vercel.app"; // demo brain with made-up notes (tools/demo-brain), read-only
 const PH_BRAIN = "YOUR-BRAIN.vercel.app";
 const PH_READER = "https://YOUR-READER.vercel.app/mcp/YOUR-PASSWORD";
 
@@ -247,7 +247,7 @@ function renderAgent() {
     ${codes.map(([cap, t, one]) => codeBox(fill(t), cap, !!one)).join("")}
     ${a.test ? `<p class="hint">Test it. ${fill(a.test)}</p>` : ""}
     ${state.which === "reader" && !state.rhost ? `<p class="hint">Deploy your reader first (step above in <a href="#connect">Connectors</a>), then its link shows here.</p>` : ""}
-    ${state.which === "brain" && !state.brain ? `<p class="hint">Paste your brain's link in <a href="#make">step 2</a> and these fill in. Or hit <b>Try a real one</b> to test with Yuvraj's.</p>` : ""}
+    ${state.which === "brain" && !state.brain ? `<p class="hint">Paste your brain's link in <a href="#make">step 2</a> and these fill in. Or hit <b>Try the demo</b> to test with the demo brain.</p>` : ""}
   </div>`;
 }
 
@@ -451,7 +451,7 @@ function setBrain(v, quiet) {
   $("#brainUrl").value = state.brain;
   $("#brainUrl").classList.toggle("ok", !!state.brain);
   $("#brainHint").innerHTML = state.brain
-    ? `Filled in everywhere. Your connector link: <code>${esc(brainMcp())}</code>${state.brain === DEMO_BRAIN ? " (Yuvraj's, read-only: swap in yours when it's ready)" : ""}`
+    ? `Filled in everywhere. Your connector link: <code>${esc(brainMcp())}</code>${state.brain === DEMO_BRAIN ? " (the demo brain, read-only: swap in yours when it's ready)" : ""}`
     : `No link yet? Snippets show <code>${PH_BRAIN}</code> until you paste one.`;
   refresh();
   if (!quiet && state.brain) { const r = $("#brainUrl").getBoundingClientRect(); confetti(r.right - 20, r.top + 10, 12, 0.7); }
@@ -684,7 +684,7 @@ function init() {
 
   $("#brainUrl").addEventListener("change", (e) => setBrain(e.target.value));
   $("#brainUrl").addEventListener("keydown", (e) => { if (e.key === "Enter") setBrain(e.target.value); });
-  $("#tryYuvraj").addEventListener("click", () => { setBrain(DEMO_BRAIN); toast("LOADED A REAL BRAIN"); });
+  $("#tryYuvraj").addEventListener("click", () => { setBrain(DEMO_BRAIN); toast("LOADED THE DEMO BRAIN"); });
   $("#readerUrl").addEventListener("input", (e) => { state.rhost = host(e.target.value); store.set("mb-rhost", state.rhost); e.target.classList.toggle("ok", !!state.rhost); refresh(); });
   $("#readerPass").addEventListener("input", (e) => { state.rpass = e.target.value.trim(); refresh(); });
 
