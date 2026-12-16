@@ -2,6 +2,20 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-16 · Second brains video v1 cut
+
+**Status:** First cut of "do second brains actually work" rendered (7:08, 1080p). The cursor-driven tactile edit uses demo-brain recordings and real research. The Premiere/AE package comes after the cut is locked.
+**Learned**
+- He wants real research over made-up animation: paper pages with highlights, real X posts with stats, and charts with sources on the card.
+- Reels cut from a reference video can hide full-frame shots of its host for a split second. Check every clip and b-roll range frame by frame before you use it.
+- Screenshots of the source pages (papers, articles, gists) came from his Mac with Playwright. Google Trends returns 429 to automated browsers.
+**Mistakes and fixes**
+- Wide HN screenshots looked tiny on a 1080p frame. Crop to whole text lines using OCR line boxes.
+- Some beats had a blank second before the first element dragged in. Bring something in at the start of every beat.
+- The event dump crashed on object-shaped hl (terminal cards). Guard with Array.isArray.
+**Next**
+- His notes on v1, then layered renders + XML for Premiere/AE.
+
 ## 2026-12-16 · Second brain video planned
 
 **Status:** Plan written for a pxlvzn video on "do second brains actually work", built on his own vault as the test case. Angle: second brains a human reads mostly fail; a vault agents read at build time works. Waiting on his review.
