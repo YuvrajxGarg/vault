@@ -52,8 +52,18 @@ before making their own. Every note here is demo data. Read-only: no capture key
 passcode. Make your own at https://brain.pxlvzn.in.
 MD
 
+# a throwaway git history of the demo's own (one commit per note, on its added date), so
+# LOG.md and anything else that reads git sees the demo, never the parent repo; dropped after
+git init -q -b main . && export GIT_AUTHOR_NAME=Sam GIT_AUTHOR_EMAIL=sam@example.com GIT_COMMITTER_NAME=Sam GIT_COMMITTER_EMAIL=sam@example.com
+git add -A ':!topics' ':!concepts/*.md' && GIT_AUTHOR_DATE="2026-11-25T10:00:00+05:30" GIT_COMMITTER_DATE="2026-11-25T10:00:00+05:30" git commit -qm "setup: make it mine"
+for f in $(grep -l '^added:' topics/*/*.md | xargs grep -H '^added:' | sort -t: -k3 | cut -d: -f1); do
+  d=$(sed -n 's/^added: *//p' "$f"); t=$(sed -n 's/^title: *//p' "$f")
+  git add "$f" && GIT_AUTHOR_DATE="${d}T11:00:00+05:30" GIT_COMMITTER_DATE="${d}T11:00:00+05:30" git commit -qm "add: $t"
+done
+git add -A && GIT_AUTHOR_DATE="2026-12-06T18:00:00+05:30" GIT_COMMITTER_DATE="2026-12-06T18:00:00+05:30" git commit -qm "concept: Pixel game look"
 python3 scripts/link_doctor.py --fix >/dev/null
 python3 scripts/build_index.py >/dev/null || true
+rm -rf .git
 python3 scripts/check_notes.py | tail -1
 echo "demo ready in $OUT ($(find topics -name '*.md' ! -name .gitkeep | wc -l) notes)"
 grep -rIlE "YuvrajxGarg/(vault|second-brain)|(vault|brainy)\.pxlvzn\.in|1451703718" . | sed 's/^/  still names the real brain: /' || true
