@@ -2,6 +2,17 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-16 · Thumbs: research without copying
+
+**Status:** v4 research thumbs rejected as rip-offs; v5_original (10 new concepts) delivered, waiting for a pick.
+
+**Mistakes and fixes**
+- Feeding competitor thumbnails to GPT Image as references produced near-copies of their layouts. Fix: take only words and ideas from the research; use only our own style reference (Fireship layout) plus the graph and logo refs.
+- GPT Image added Fireship's "Code Report" badge from the style ref; removed with an edit pass. Check every badge and logo.
+
+**Taste**
+- He wants original imagery that carries his take, not niche lookalikes.
+
 ## 2026-12-16 · Second brain thumbs research round
 
 **Status:** 10 more second brain thumbnails (v4_research) made from outlier research; waiting for a pick.
