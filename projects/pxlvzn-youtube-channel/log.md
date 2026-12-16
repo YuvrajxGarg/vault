@@ -2,6 +2,22 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-16 · Second brain thumbs research round
+
+**Status:** 10 more second brain thumbnails (v4_research) made from outlier research; waiting for a pick.
+
+**Learned**
+- Rank niche videos by views divided by channel subs (this-year filter); small channels at 100-500x show what the topic itself pulls, not the creator.
+- Winning words in the second brain niche (Dec 2026): "Actually Works", "Not a Second Brain", "Stop...", "Killed / DEAD / it's over?", "Here is proof", "Levels".
+- Winning imagery: Obsidian crystal + Claude icon or Claude Code critter, gravestones, cracked app icons, a box spilling a glowing graph, a growth curve, a crossed-out graph, plus a real face.
+- GPT Image with a competitor thumb as image 1 copies the layout closely; good for A/B tests, but too close to the original to use as the main thumb.
+
+**Mistakes and fixes**
+- Face swaps onto a competitor layout keep the likeness only roughly; use a real interview thumb of the person as the face ref and check the face.
+
+**Next**
+- He picks a direction; then finalize and A/B test 2-3 of them.
+
 ## 2026-12-16 · Second brain video thumbnails v1
 
 **Status:** 8 thumbnail options made for the "do second brains actually work" video, cleaned of AI metadata, waiting on his pick.
