@@ -38,9 +38,9 @@ for d, _, fs in os.walk("."):
         if t != s: open(p, "w", encoding="utf-8").write(t)
 v = json.load(open("vercel.json"))
 # notes are prebuilt here (build_index would read the parent repo's git log), so the
-# Vercel build only makes the graph data; rebuild only when this folder changes; no previews
+# Vercel build only makes the graph data; rebuild only when this folder changed since the last deploy; no previews
 v["buildCommand"] = "node scripts/build_graph.mjs"
-v["ignoreCommand"] = "git diff --quiet HEAD^ HEAD -- ."
+v["ignoreCommand"] = "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- ."
 v["git"] = {"deploymentEnabled": {"*": False, "main": True}}
 json.dump(v, open("vercel.json", "w"), indent=2)
 PY
