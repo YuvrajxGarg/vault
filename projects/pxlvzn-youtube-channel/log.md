@@ -2,6 +2,21 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-16 · Second brain video planned
+
+**Status:** Plan written for a pxlvzn video on "do second brains actually work", built on his own vault as the test case. Angle: second brains a human reads mostly fail; a vault agents read at build time works. Waiting on his review.
+
+**Learned**
+- Both reference videos (Eric Morrison's satire, JA Westenberg's deletion essay) attack capture-everything brains for humans; neither tests one whose reader is an agent.
+- His own stats make the honest middle of the video: 24% of notes touched, 53 saves in one day, 75 commits building brain features vs 0 answers filed back.
+- The log records writes only, so agent reads have no number yet; a read counter would give the video its key stat.
+
+**Taste**
+- His thesis: a vault for references, taste and agent lessons, not a record of everything; he'd write the notes himself if he had time.
+
+**Next**
+- He reviews the plan; add Reddit opinions via his Mac; verify snippet quotes; add a read counter; then script.
+
 ## 2026-12-15 · Ep 3 thumbnails v1
 
 **Status:** 8 first-pass Hall of Shame thumbnails made with GPT Image (Fireship thumbs as refs), metadata stripped, waiting on his pick.
