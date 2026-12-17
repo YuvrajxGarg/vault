@@ -36,6 +36,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [Computer use vocabulary](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/computer-use-agent-vocabulary.md): `technique` · ai · vocabulary to give a coding agent when building a computer use agent
 - [Astra keyframe animation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/animation/astra-keyframe-animation-mcp.md): `technique` · animation · an AI model (Astra 6.3) posing a rigged character and setting keyframes on its own through an MCP connection to a 3D app
 - [pxlvzn YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/pxlvzn-youtube-channel/project.md): `project` · youtube · my own YouTube channel about AI and what you can build with AI, in a Fireship / BigBoxSWE style
 - [playthemargin YouTube channel](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/playthemargin-youtube-channel/project.md): `project` · youtube · my football YouTube channel: video essays on clubs and the game, in the style of The Football Realm and PedTalksSports
