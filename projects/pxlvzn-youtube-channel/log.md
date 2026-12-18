@@ -2,6 +2,18 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-19 · AGI video first cut
+
+**Status:** First cut of the "internet declared AGI" video rendered (7:34). 11 real clips of credible people are spliced into the VO, which pauses while they talk. Every other beat is a real page with an OCR-measured highlight. Waiting on his notes.
+**Learned**
+- Whisper can write "buy" as "by". An AT('word') lookup that misses throws mid-file and silently drops every later beat. Count the beats after check.js.
+- Stock end-of-clip frames can fade into outro cards. Keep b-roll offsets clear of a trim's last 2 s.
+- When captions sit at y 930, the bottom-left credit and the caption no longer collide.
+**Mistakes and fixes**
+- The cloud environment allowlist had a typo ("udiocdn" instead of "audiocdn"), so Epidemic downloads were blocked. Fixed; the cloud can now download Epidemic directly.
+**Next**
+- His review, then a Premiere/AE package if he wants it.
+
 ## 2026-12-18 · AGI declared video: research and script
 
 **Status:** Next video picked ("the internet declared AGI"); research and script v1 written, waiting on his review.
