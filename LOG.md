@@ -1615,3 +1615,16 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M projects/.sync/windows.json
 
 ## [2026-12-17 08:43] suggest | suggest: 2 build ideas for 2026-12-17 · 6c7ea0d
+
+## [2026-12-17 12:23] ingest | add: Computer use vocabulary · adf8369
+- M ME.md
+- M TASTE.md
+- M topics/ai/agent-harness-roadmap.md
+- A topics/ai/computer-use-agent-vocabulary.md
+
+## [2026-12-18 03:13] suggest | suggest: 2 build ideas for 2026-12-18 · 4441c51
+
+## [2026-12-18 08:15] edit | edit: setup site loads Vercel Web Analytics · 412dc66
+
+## [2026-12-18 12:43] project | log: pxlvzn-youtube-channel 2026-12-18 (from chat) · ddcf9a2
+- M projects/pxlvzn-youtube-channel/log.md
