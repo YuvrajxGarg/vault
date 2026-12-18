@@ -2,6 +2,21 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-18 · AGI declared video: research and script
+
+**Status:** Next video picked ("the internet declared AGI"); research and script v1 written, waiting on his review.
+
+**Learned**
+- Topic came from X, not news sites: the LifeArchitect 100% countdown and an "AI 2027 is 81% accurate" post were driving the conversation.
+- Strongest angle is the motive behind each claim: every AGI declaration this year used a definition the speaker's product already meets (GPUs, a newsletter, a launch).
+- The "81%" covered only the 39% of predictions graded; a second tracker says 51%. Zooming into the screenshot is a ready-made receipt.
+
+**Mistakes and fixes**
+- Cloud fetch can't open news hosts, so facts came from search summaries; listed checks to confirm on the Mac before recording.
+
+**Next**
+- His notes on script v1, then the a16z clip timestamp and screenshots on the Mac.
+
 ## 2026-12-16 · Thumbs: research without copying
 
 **Status:** v4 research thumbs rejected as rip-offs; v5_original (10 new concepts) delivered, waiting for a pick.
