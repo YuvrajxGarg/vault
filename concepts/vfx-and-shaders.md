@@ -3,7 +3,7 @@ title: VFX and shaders
 about: real-time game effects, shaders an agent can write, and VFX tools for footage
 match: [vfx, shader]
 added: 2026-12-13
-synthesized: 2026-12-13
+synthesized: 2026-12-19
 ---
 
 ## Overview
@@ -37,6 +37,10 @@ splats ([[4dgs-single-video-test]]) and Ladybug as the bar for the Revolio Labs 
 - **Stylised beats realistic for his games.** Painterly light-accumulation leaves, a tiled
   noise waterfall, a crisp top-down look ([[blender-painterly-leaf-shader]],
   [[godot-waterfall-texture-array-shader]], [[lastmaglab-top-down-shooter]]).
+- **Name the rendering technique to get the look.** Prompting an agent with graphics terms
+  (PBR, TAA, bloom, lens post effects, volumetrics, baked GI, parallax occlusion) and letting
+  it play its own build is how the realistic AI-built games are made
+  ([[astra-realistic-games-guide]]).
 - **AI in a VFX pass gets labelled.** Tag strips "made with AI" credentials so one assisted
   pass doesn't relabel human work ([[tag-ai-tag-remover]]).
 
@@ -49,7 +53,7 @@ splats ([[4dgs-single-video-test]]) and Ladybug as the bar for the Revolio Labs 
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_19 notes. Members: notes tagged #vfx, #shader._
+_20 notes. Members: notes tagged #vfx, #shader._
 
 ### Built
 
@@ -62,6 +66,7 @@ _19 notes. Members: notes tagged #vfx, #shader._
 
 ### Techniques and advice
 
+- [[astra-realistic-games-guide]] Astra realistic games guide: resource list and prompting tips for building realistic-looking games with an AI coding agent
 - [[procedural-impact-frame-vfx]] Procedural impact frame: hits that feel heavy from one procedural anime impact frame, no hand-drawn art, fitted to each hit's position …
 - [[liquigen-blood-flipbooks]] LiquiGen blood flipbooks: cheap, convincing game blood splatter from LiquiGen sims exported as mesh flipbooks
 - [[shopify-bfcm-skate-game]] Shopify skate game: tech breakdown of a 4K 120fps browser skate game under 20MB that also runs on mobile

@@ -37,3 +37,4 @@ https://x.com/milindlabs/status/2133226263250923964?a=I07JYtWIon63vJbN1Iw&s=46
 - [[agent-harness-roadmap]]: the same kind of what-to-learn list, for agent harnesses in general
 - [[cloudflare-computer-agent-sandbox]]: a sandboxed computer for agents, the safety side of this list
 - [[claptrap-agent-app]]: an agent app UI, next to the agent UI terms here
+- [[astra-realistic-games-guide]]: both prompting, agents
