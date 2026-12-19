@@ -1638,3 +1638,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M projects/pxlvzn-youtube-channel/log.md
 
 ## [2026-12-19 08:43] suggest | suggest: 2 build ideas for 2026-12-19 · ef266fc
+
+## [2026-12-19 17:53] ingest | add: Astra realistic games guide · eb1f5ed
+- M ME.md
+- M TASTE.md
+- M concepts/vfx-and-shaders.md
+- M topics/ai/computer-use-agent-vocabulary.md
+- A topics/gamedev/astra-realistic-games-guide.md
