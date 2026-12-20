@@ -1648,3 +1648,20 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M concepts/vfx-and-shaders.md
 - M topics/ai/computer-use-agent-vocabulary.md
 - A topics/gamedev/astra-realistic-games-guide.md
+
+## [2026-12-19 22:00] sync | sync: vault from windows (pxlvzn-youtube-channel): 1 pull · 3a1b141
+- M ME.md
+- M TASTE.md
+- M projects/.sync/windows.json
+
+## [2026-12-20 13:54] project | log: pxlvzn-youtube-channel 2026-12-20 (from chat) · 1368820
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-20 14:20] project | log: pxlvzn-youtube-channel 2026-12-20 (from chat) · e87f72e
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-20 14:31] project | log: pxlvzn-youtube-channel 2026-12-20 (from chat) · ebcd724
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-20 18:33] project | log: pxlvzn-youtube-channel 2026-12-20 (from chat) · 57d7090
+- M projects/pxlvzn-youtube-channel/log.md
