@@ -2,6 +2,23 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-20 · GTA 6 edit cut v1
+
+**Status:** GTA 6 port video cut v1 (7:28) rendered in the AGI screen-recording style with subtitle pills, 8-track cinematic score, now on Frame review.
+
+**Learned**
+- A Mac session can trim clips, b-roll and clean screenshots while the cloud builds the edit. That got the assets in within about an hour.
+- RainyTech burns captions into its videos, so the subtitle pill is turned off over its clips to avoid doubled text.
+- Pick music offsets from each track's loudness curve, so the ending track builds into the last line.
+
+**Mistakes and fixes**
+- desk.js already defines FPS=30, so the fps chart widget was renamed.
+- The takedown counter briefly showed 16,042 against the VO's ~15.5k. It now settles at 15,000+.
+- The VO said "before the takedown". The word was spliced to "after" to match the timeline.
+
+**Next**
+- His Frame notes on v1.
+
 ## 2026-12-20 · GTA 6 script v2, port angle
 
 **Status:** Script v2 written for the GTA 6 video on the new angle (a teen, Claude and the PC port of the leaked Xbox build, and Take-Two's GitHub takedowns). Clip list and receipts are done. Next is downloading and transcribing clips on the Mac.
