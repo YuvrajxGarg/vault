@@ -2,6 +2,19 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-20 · Artists should use AI: plan
+
+**Status:** Research and angle plan done for a controversial pxlvzn video on why artists should use AI; waiting on his pick of angle before scripting.
+
+**Learned**
+- The anti-AI side owns this topic on YouTube (Rick Beato 3.4M, Jazza "I was wrong about AI" 1.07M, SamDoesArts 883K); pro-AI videos top out near 91K.
+- Strongest hook: Jazza's own line that skilled artists left AI while shortcut-seekers stayed, which argues for artists using it.
+- Getty lost its UK appeal vs Stability AI on 10 Dec 2026, so courts aren't stopping training on artists' work.
+
+**Next**
+- He picks an angle (recommended: "quitting AI backfired" + how-to second half), then verify Spider-Verse, EEAAO and Brutalist examples and write script v1.
+- Consider his own voice, not an AI voice, for this one.
+
 ## 2026-12-19 · AGI video first cut
 
 **Status:** First cut of the "internet declared AGI" video rendered (7:34). 11 real clips of credible people are spliced into the VO, which pauses while they talk. Every other beat is a real page with an OCR-measured highlight. Waiting on his notes.
