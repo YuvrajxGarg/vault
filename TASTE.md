@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 202 entries, 102 with style notes. Rebuilt on every filing._
+_From 203 entries, 102 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -131,7 +131,7 @@ _From 202 entries, 102 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 7
 - `game-ref`: 4
-- `tool`: 37
+- `tool`: 38
 - `technique`: 49
 - `advice`: 10
 - `idea`: 3
@@ -142,7 +142,7 @@ _From 202 entries, 102 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (46), #agents (40), #inspiration (33), #open-source (33), #to-try (33), #claude (24), #reference (23), #ui (22), #visual-design (20), #3d-character (18), #desktop-app (18), #mcp (18), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #rigging (11), #video-generation (11)
+#own-project (46), #agents (41), #open-source (34), #to-try (34), #inspiration (33), #claude (24), #reference (23), #ui (22), #visual-design (20), #3d-character (19), #mcp (19), #desktop-app (18), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #rigging (11), #video-generation (11)
 
 ### Style notes and where they come from
 
@@ -497,6 +497,7 @@ _From 202 entries, 102 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Humanoit character editor](topics/gamedev/humanoit-character-editor.md) (`tool`): an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
 - [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md) (`tool`): edit any video with shaders, no AI video model
 - [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md) (`library`): one lead agent plans, four subagents build, shown live as a UI
 - [PKGD thumbnail reshoot](topics/video-editing/pkgd-thumbnail-reshoot-tool.md) (`tool`): start directing the thumbnail and stop prompting": reshoot a thumbnail with real camera and light controls

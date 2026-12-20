@@ -3,7 +3,7 @@ title: 3D character pipeline
 about: getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender
 match: [3d-character, rigging, cloth-sim]
 added: 2026-12-08
-synthesized: 2026-12-16
+synthesized: 2026-12-21
 ---
 
 ## Overview
@@ -37,6 +37,9 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
   ([[cascadeur-2026-3-release]]), an agent keying a rigged character pose by pose over MCP
   ([[astra-keyframe-animation-mcp]]), lip sync from a voice file ([[mhfrt-lip-sync-addon]]); in engine,
   foot IK and IK-only first-person hands ([[godot-foot-ik-als]], [[unity-bodycam-ik-hands]]).
+- **Photo to realistic human:** Humanoit, a free browser editor whose wizard and LLM skills guide an
+  agent from a photo to a matching character, using Gemini and Tripo for fidelity (~$1, up to 2 hours)
+  ([[humanoit-character-editor]]).
 - **Unreal route:** MetaHumans from photos, agent-driven ([[metahuman-maker-agent-addon]]);
   Epic's free stylized MetaHuman and MCP tutorials ([[unreal-november-learning]]).
 - **Look target** for his own game: stylised cartoon 3D in an everyday Indian street
@@ -50,7 +53,7 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_24 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
+_25 notes, 1 new since the last synthesis (2026-12-16). Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Techniques and advice
 
@@ -68,6 +71,7 @@ _24 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Tools
 
+- [[humanoit-character-editor]] Humanoit character editor: an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills · _new since synthesis_
 - [[human-generator-blender-addon]] Human Generator addon: realistic custom humans in Blender in seconds instead of days
 - [[gameable-splat-character]] Gameable splat character: photoreal talking characters running in the browser, from a single image
 - [[smart-outfit-weights-addon]] Smart Outfit Weights: weight transfer for baggy outfits without the weights bleeding onto the other leg or arm

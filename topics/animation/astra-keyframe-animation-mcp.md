@@ -26,3 +26,4 @@ https://x.com/kiaran_ritchie/status/2132892169233158294?a=Z6dEBmkvsP1zsKjFVxw&s=
 - [[claude-blender-samurai-build]]: Claude rigging and animating a character in Blender with code
 - [[blender-mcp-storybook-hero-workflow]]: same idea, an agent driving a 3D app over MCP to make a character
 - [[cascadeur-2026-3-release]]: AI-assisted character posing and keyframing
+- [[humanoit-character-editor]]: both 3d-character, mcp, agents

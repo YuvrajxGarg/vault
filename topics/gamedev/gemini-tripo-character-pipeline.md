@@ -26,3 +26,4 @@ https://x.com/majidmanzarpour/status/2129247593888931958
 - [[ac9-cloth-sim-agent]]: also an agent driving a Tripo-made 3D asset
 - [[claude-blender-samurai-build]]: another AI-built 3D character
 - [[tripo-to-game-ready-character]]: Tripo pipelines to game-ready characters
+- [[humanoit-character-editor]]: both 3d-character, mcp

@@ -36,6 +36,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [Humanoit character editor](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/humanoit-character-editor.md): `tool` · gamedev · an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
 - [Astra realistic games guide](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/astra-realistic-games-guide.md): `technique` · gamedev · resource list and prompting tips for building realistic-looking games with an AI coding agent
 - [Computer use vocabulary](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/computer-use-agent-vocabulary.md): `technique` · ai · vocabulary to give a coding agent when building a computer use agent
 - [Astra keyframe animation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/animation/astra-keyframe-animation-mcp.md): `technique` · animation · an AI model (Astra 6.3) posing a rigged character and setting keyframes on its own through an MCP connection to a 3D app
