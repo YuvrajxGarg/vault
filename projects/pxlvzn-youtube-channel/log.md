@@ -2,6 +2,21 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-20 · GTA 6 engineering research and script
+
+**Status:** Research, clip list and script v1 done for "How GTA 6 fits all of Florida inside a PS5"; waiting on his script notes before VO.
+
+**Learned**
+- Strongest story-led hook was a real engineer on camera (ex-Rockstar technical director on GTA 3 streaming hacks), not a montage; it sets up callbacks for the whole video.
+- Angle: every GTA is a race between player and loading; in GTA 6 the bottleneck moved from disc to simulated people (30 fps, CPU-bound).
+- Primary receipts beat news coverage: the public GitHub DMCA repo has the full Take-Two notice (3,007 repos).
+
+**Mistakes and fixes**
+- News sites can't be fetched from the cloud; verified claims through YouTube transcripts and cross-checked press claims across several outlets instead, and cut single-source claims.
+
+**Next**
+- His script feedback, then VO, clip downloads and transcription on the Mac to lock in/out points.
+
 ## 2026-12-20 · Artists should use AI: plan
 
 **Status:** Research and angle plan done for a controversial pxlvzn video on why artists should use AI; waiting on his pick of angle before scripting.
