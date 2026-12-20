@@ -1670,3 +1670,12 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M ME.md
 - M TASTE.md
 - M projects/.sync/mac.json
+
+## [2026-12-21 01:45] ingest | add: Humanoit character editor · af1e9f3
+- M ME.md
+- M TASTE.md
+- M concepts/3d-character-pipeline.md
+- M topics/animation/astra-keyframe-animation-mcp.md
+- M topics/gamedev/gemini-tripo-character-pipeline.md
+- A topics/gamedev/humanoit-character-editor.md
+- … 1 more files

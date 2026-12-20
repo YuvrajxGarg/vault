@@ -16,7 +16,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 Synthesis pages that tie many notes together under one theme, with links to each note. Read one for the big picture; use search or the notes themselves for precise facts.
 
-- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (24 notes)
+- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (25 notes)
 - [Agent reliability](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-reliability.md): what makes AI agents dependable, from code checks to model routing and shared config (13 notes)
 - [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (10 notes)
 - [AI video generation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/ai-video-generation.md): making and fixing video with AI models, from prompting and relighting to upscaling and compositing (11 notes)
@@ -37,6 +37,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 ## Notes
 
 - [Humanoit character editor](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/humanoit-character-editor.md): `tool` · gamedev · an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
+- [Astra Blender moth film](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/astra-blender-moth-film.md): `style-ref` · ai · a whole cinematic Blender piece made from scratch by an AI model, without a person opening Blender once
 - [Astra realistic games guide](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/astra-realistic-games-guide.md): `technique` · gamedev · resource list and prompting tips for building realistic-looking games with an AI coding agent
 - [Computer use vocabulary](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/computer-use-agent-vocabulary.md): `technique` · ai · vocabulary to give a coding agent when building a computer use agent
 - [Astra keyframe animation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/animation/astra-keyframe-animation-mcp.md): `technique` · animation · an AI model (Astra 6.3) posing a rigged character and setting keyframes on its own through an MCP connection to a 3D app

@@ -122,13 +122,13 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 203 entries, 102 with style notes. Rebuilt on every filing._
+_From 204 entries, 103 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 8
 - `asset-source`: 5
-- `style-ref`: 22
+- `style-ref`: 23
 - `website-ref`: 7
 - `game-ref`: 4
 - `tool`: 38
@@ -142,7 +142,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (46), #agents (41), #open-source (34), #to-try (34), #inspiration (33), #claude (24), #reference (23), #ui (22), #visual-design (20), #3d-character (19), #mcp (19), #desktop-app (18), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #rigging (11), #video-generation (11)
+#own-project (46), #agents (42), #inspiration (34), #open-source (34), #to-try (34), #claude (24), #reference (23), #ui (22), #visual-design (20), #3d-character (19), #mcp (19), #desktop-app (18), #blender (17), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #rigging (11), #video-generation (11)
 
 ### Style notes and where they come from
 
@@ -155,6 +155,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 - **pixel art** ×2: [Rohit Learns Ball](topics/revolio/rohit-learns-ball.md), [Pixel sprite search](topics/gamedev/pixel-search-sprite-database.md)
 - **r mark with animated eyes** ×2: [Revolio Labs app](topics/revolio/revolio-labs-app.md), [Revolio Labs](topics/revolio/revolio-labs.md)
 - **red accent** ×2: [TV Stack toy](topics/gamedev/tv-stack-music-toy.md), [NPCs on Strike](topics/gamedev/npcs-on-strike-concept.md)
+- **shallow depth of field** ×2: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md), [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **single lime accent** ×2: [PXLVZN label](topics/tech/pxlvzn-label.md), [PXL app hub](topics/tech/pxl-app-hub.md)
 - **split screen code panel and blender viewport** ×2: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md), [Claude Blender samurai](topics/animation/claude-blender-samurai-build.md)
 - **16-bit snes pixel art**: [Sprite and sound prompt](topics/gamedev/sprite-sheet-spectrogram-prompt.md)
@@ -337,6 +338,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 - **low poly low-res textures**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **macro cd drive close-up**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
+- **macro moth wing scales**: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md)
 - **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **magenta and violet energy slash**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
 - **manga speed lines**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
@@ -409,6 +411,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 - **red and black samurai armour on grey stage**: [Claude Blender samurai](topics/animation/claude-blender-samurai-build.md)
 - **red ink outline accents**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **ring-progress workload chips**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
+- **robot hand silhouette on white**: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md)
 - **rolling counters**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **rotatable mini 3d figures as list icons**: [Tiny 3D exercise animations](topics/tech/tiny-3d-exercise-animations.md)
 - **rounded white cards on light grey**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
@@ -424,7 +427,6 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 - **serif italic accents**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **serif plus grotesk type**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **serif titles with small caps labels**: [Neural network data viz](topics/design/neural-network-data-viz.md)
-- **shallow depth of field**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **shared kit palettes**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **side-on pixel-art scenes**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **sidebar plus chat panes**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
@@ -471,6 +473,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 - **top-down pixel art**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **top-down racing track**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **torn cloak strips**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
+- **translucent veined wings**: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md)
 - **two-tone cream and red-orange paint**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **ui mockups in motion**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **unreal editor viewport**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
@@ -479,6 +482,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 - **walkable stylised 3d city**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **warm film-like tones**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **warm golden hour on a white kitchen**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
+- **warm orange and violet iridescence**: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md)
 - **warm painterly palette**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **warm soft lighting**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
@@ -498,6 +502,7 @@ _From 203 entries, 102 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [Humanoit character editor](topics/gamedev/humanoit-character-editor.md) (`tool`): an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
+- [Astra Blender moth film](topics/ai/astra-blender-moth-film.md) (`style-ref`): a whole cinematic Blender piece made from scratch by an AI model, without a person opening Blender once
 - [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md) (`tool`): edit any video with shaders, no AI video model
 - [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md) (`library`): one lead agent plans, four subagents build, shown live as a UI
 - [PKGD thumbnail reshoot](topics/video-editing/pkgd-thumbnail-reshoot-tool.md) (`tool`): start directing the thumbnail and stop prompting": reshoot a thumbnail with real camera and light controls

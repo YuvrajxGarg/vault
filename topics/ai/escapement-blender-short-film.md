@@ -30,3 +30,4 @@ Repo: https://github.com/Leonxlnx/escapement
 - [[raea-render-engine]]: agents writing code that renders video
 - [[claude-video-tools-compared]]: Claude making 3D video scenes
 - [[blender-mcp-vs-cli]]: Blender work done with AI
+- [[astra-blender-moth-film]]: both 3d-art, blender, agents
