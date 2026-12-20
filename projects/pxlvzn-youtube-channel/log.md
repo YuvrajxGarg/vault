@@ -2,6 +2,24 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-20 · GTA 6 script v2, port angle
+
+**Status:** Script v2 written for the GTA 6 video on the new angle (a teen, Claude and the PC port of the leaked Xbox build, and Take-Two's GitHub takedowns). Clip list and receipts are done. Next is downloading and transcribing clips on the Mac.
+
+**Learned**
+- A "how the tech works" angle is weak when every game does the same thing. A real story with people and stakes beats an explainer.
+- GitHub's public DMCA repo is a strong primary source. Counting the notices gave real numbers for a chart (23 notices, about 15,500 repos in three weeks).
+- Commit search for "Co-Authored-By: Claude" finds receipts you can screenshot.
+
+**Mistakes and fixes**
+- Don't quote search hit counts as facts. Spot-check the actual commit instead.
+- Cut single-source stories (the arrest claim, the blocked subscription) even when they're juicy.
+
+**Next**
+- Transcribe the MVG, RainyTech, Rockett and DF clips for exact in/outs.
+- Screenshot the news receipts on the Mac.
+- Record the VO.
+
 ## 2026-12-20 · GTA 6 engineering research and script
 
 **Status:** Research, clip list and script v1 done for "How GTA 6 fits all of Florida inside a PS5"; waiting on his script notes before VO.
