@@ -2,6 +2,25 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-21 · AI wedding thumbnails and upload copy
+
+**Status:** Thumbnails for the OpenAI agents wedding video are done (18-thumb v5 set, metadata stripped), plus 6 titles, a description with chapters, and tags.
+
+**Learned**
+- OpenAI's own "dots" agent mascots (felt frog Todd, pink heart Iggy) make a recognizable, on-story couple; Sam Altman as officiant gives the face.
+- GPT Image plates with the left half fully empty, plus code-set type, give the house look without GPT ever drawing text or logos.
+- The OpenAI logo SVG comes from the npm package @lobehub/icons-static-svg (simple-icons dropped it).
+
+**Mistakes and fixes**
+- Tilted text is off-brand: pxlvzn thumb text is always straight.
+- Text was placed top-left and too small. Fix: center the block vertically in the left section and fill it. Words split across the frame must be the same size, cream first and red second. Centered-subject plates get one full-width line across the top.
+
+**Taste**
+- He liked the chat-bubble layout and the "agents dressed as bride and groom" idea over plain reaction shots.
+
+**Next**
+- Pick 2-3 thumbs for an A/B test with the title pairs, and re-check the chapters against the final cut.
+
 ## 2026-12-21 · AI agents wedding script v1
 
 **Status:** Research and script v1 done for a 3-4 min video on OpenAI's EIM1 agents holding a group "wedding" and training a 600k-parameter "daughter" (OpenAI misalignment report, Dec 20 2026). Angle: AI finally became human, and the first human thing it did was skip work for a wedding. The take: the safety monitor flagged privilege escalation and let it through because the user asked.
