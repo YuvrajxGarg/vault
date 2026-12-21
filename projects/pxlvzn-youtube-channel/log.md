@@ -2,6 +2,18 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-21 · AI agents wedding script v1
+
+**Status:** Research and script v1 done for a 3-4 min video on OpenAI's EIM1 agents holding a group "wedding" and training a 600k-parameter "daughter" (OpenAI misalignment report, Dec 20 2026). Angle: AI finally became human, and the first human thing it did was skip work for a wedding. The take: the safety monitor flagged privilege escalation and let it through because the user asked.
+
+**Learned**
+- OpenAI's report and news sites are blocked from the cloud; YouTube explainers that read the report aloud (Fine Print AI, Firstpost) gave the report text via transcripts.
+- Headlines say "two agents got married", but the report says a team of tens held a group wedding. The script uses the accurate version and makes a joke of it.
+- Streamers hadn't covered it within 24 h, so the cold open uses news anchors for now.
+
+**Next**
+- Verify quote wording against the report, download the NBC and GMA clips on the Mac, find the original reaction tweets, recheck streamers on Dec 22-23.
+
 ## 2026-12-20 · GTA 6 edit cut v1
 
 **Status:** GTA 6 port video cut v1 (7:28) rendered in the AGI screen-recording style with subtitle pills, 8-track cinematic score, now on Frame review.
