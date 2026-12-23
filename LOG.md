@@ -1679,3 +1679,24 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M topics/gamedev/gemini-tripo-character-pipeline.md
 - A topics/gamedev/humanoit-character-editor.md
 - … 1 more files
+
+## [2026-12-21 03:16] ingest | add: Astra Blender moth film · b4c8e20
+- M ME.md
+- M TASTE.md
+- M concepts/3d-character-pipeline.md
+- A topics/ai/astra-blender-moth-film.jpg
+- A topics/ai/astra-blender-moth-film.md
+- M topics/ai/blender-mcp-vs-cli.md
+- … 1 more files
+
+## [2026-12-21 08:43] suggest | suggest: 3 build ideas for 2026-12-21 · 527015c
+
+## [2026-12-21 22:28] project | log: pxlvzn-youtube-channel 2026-12-21 (from chat) · e582087
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-21 23:44] project | log: pxlvzn-youtube-channel 2026-12-21 (from chat) · a7e402d
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-22 08:43] suggest | suggest: 2 build ideas for 2026-12-22 · 774bbcc
+
+## [2026-12-23 08:43] suggest | suggest: 2 build ideas for 2026-12-23 · fb9c307
