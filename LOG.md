@@ -1700,3 +1700,6 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 ## [2026-12-22 08:43] suggest | suggest: 2 build ideas for 2026-12-22 · 774bbcc
 
 ## [2026-12-23 08:43] suggest | suggest: 2 build ideas for 2026-12-23 · fb9c307
+
+## [2026-12-23 16:00] sync | sync: vault from mac (pxlvzn-youtube-channel): 1 pull · 9610bce
+- M projects/.sync/mac.json
