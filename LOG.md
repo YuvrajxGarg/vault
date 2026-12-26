@@ -1715,6 +1715,11 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 
 ## [2026-12-26 08:43] suggest | suggest: 2 build ideas for 2026-12-26 · 6053f23
 
+## [2026-12-26 16:00] sync | sync: vault from mac (pxlvzn-youtube-channel): 1 pull · 4690ad2
+- M ME.md
+- M TASTE.md
+- M projects/.sync/mac.json
+
 ## [2026-12-26 19:07] project | log: pxlvzn-youtube-channel 2026-12-26 (from chat) · 324f981
 - M projects/pxlvzn-youtube-channel/log.md
 
