@@ -36,6 +36,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [Design decision log prompt](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/design-decision-log-prompt.md): `technique` · ai · a prompt to avoid slop by making the agent list the taste calls it made on its own
 - [Humanoit character editor](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/humanoit-character-editor.md): `tool` · gamedev · an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
 - [Astra Blender moth film](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/astra-blender-moth-film.md): `style-ref` · ai · a whole cinematic Blender piece made from scratch by an AI model, without a person opening Blender once
 - [Astra realistic games guide](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/astra-realistic-games-guide.md): `technique` · gamedev · resource list and prompting tips for building realistic-looking games with an AI coding agent

@@ -21,3 +21,4 @@ https://www.instagram.com/reel/Dfu-teMSFrr/?xtok=MW45cXQ1b3c2enB4aw==
 
 ## Notes
 The skill repo from the reel is [[unslop-ui-skill]] (github.com/heydamir/unslop). Related: [[astryx-design-system]], [[cinematic-film-skill]]
+- [[design-decision-log-prompt]]: both prompting, visual-design
