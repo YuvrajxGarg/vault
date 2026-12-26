@@ -2,6 +2,20 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-26 · Half the internet video drafted
+
+**Status:** Research and first draft script done for "Half the internet isn't human". Waiting on his pick of take.
+
+**Learned**
+- Big topics need a take the large channels missed: map the beats they used first, then build only from what is left.
+- Recommended take: people are now working as the bots (ChatGPT identity swap clip, Moltbook, Meta's human callers, a chat worker in Nairobi).
+
+**Taste**
+- Topical pitches were too niche or not recent enough; he moved to broader evergreen tech topics, but wants new takes on them.
+
+**Next**
+- Confirm the flagged facts, lock the script, then record the voiceover.
+
 ## 2026-12-21 · AI wedding thumbnails and upload copy
 
 **Status:** Thumbnails for the OpenAI agents wedding video are done (18-thumb v5 set, metadata stripped), plus 6 titles, a description with chapters, and tags.
