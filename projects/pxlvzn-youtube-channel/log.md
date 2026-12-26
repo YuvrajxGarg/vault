@@ -2,6 +2,23 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-26 · Captcha video cut v2
+
+**Status:** Cut v2 (6:22) delivered, awaiting his notes.
+
+**Learned**
+- A public podcast feed gives clean interview audio when video downloads are blocked; a player UI with the real waveform carries an audio-only clip.
+- CC-licensed photo datasets make convincing image-captcha grids; a tiny real model makes an honest "computers learn to read" beat.
+
+**Mistakes and fixes**
+- Used clips from Vox, a competing explainer channel. Replaced all of them, and other tech creators' footage, with original sources and our own animations.
+
+**Taste**
+- No clips from competitor channels.
+
+**Next**
+- His notes on v2, then thumbnails and upload copy.
+
 ## 2026-12-26 · Captcha video first cut
 
 **Status:** first cut of "you have to prove you're human" (captchas, told through their inventor) is rendered at 6:21 and out for review.
