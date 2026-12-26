@@ -2,6 +2,20 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-26 · Captcha video picked and scripted
+
+**Status:** He picked "you are the one who has to prove you're human" as the take. First script draft, receipts and clip list are done, waiting on his notes.
+
+**Learned**
+- The big captcha explainers on YouTube are 3 to 9 years old, so an evergreen topic can still have a fresh gap.
+- The story runs through one person, captcha co-inventor Luis von Ahn, because one-person stories hold this channel's audience best.
+
+**Taste**
+- Preferred the take the viewer feels personally (you failing the test) over the one about hidden workers.
+
+**Next**
+- Confirm the facts marked "search", lock the script, make the ElevenLabs text.
+
 ## 2026-12-26 · Half the internet video drafted
 
 **Status:** Research and first draft script done for "Half the internet isn't human". Waiting on his pick of take.
