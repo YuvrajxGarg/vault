@@ -2,6 +2,21 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-26 · Captcha video first cut
+
+**Status:** first cut of "you have to prove you're human" (captchas, told through their inventor) is rendered at 6:21 and out for review.
+
+**Learned**
+- Check whose words a quote is before voicing it: one VO line used a journalist's phrase as if the AI had said it, so it was cut and the real quote shown.
+- When a paper gives a range across captcha types, label the chart that way.
+
+**Mistakes and fixes**
+- Clip in-points began on the tail of the previous shot; detect the picture cut and start the visual there while the audio runs.
+- B-roll ran into its next shot for a few frames before a window change; check frames at every b-roll end.
+
+**Next**
+- Feedback round, then thumbnails and upload copy.
+
 ## 2026-12-26 · Captcha video picked and scripted
 
 **Status:** He picked "you are the one who has to prove you're human" as the take. First script draft, receipts and clip list are done, waiting on his notes.
