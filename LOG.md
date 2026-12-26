@@ -1736,3 +1736,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M ME.md
 - M TASTE.md
 - M projects/.sync/windows.json
+
+## [2026-12-27 05:01] ingest | add: Design decision log prompt · 6abe9fb
+- M ME.md
+- M TASTE.md
+- A topics/ai/design-decision-log-prompt.jpg
+- A topics/ai/design-decision-log-prompt.md
+- M topics/design/ai-slop-design-rules.md
