@@ -40,4 +40,4 @@ The full CLI prompt is in his reply: https://x.com/maxt3chno/status/212922844699
 
 - [[claude-blender-samurai-build]]: also Claude driving Blender with Python scripts only
 - [[escapement-blender-short-film]]: Claude plus Blender making a full 3D piece
-- [[astra-blender-moth-film]]: both 3d-art, blender
+- [[astra-blender-moth-film]]: agent-built Blender scene, no hands on Blender

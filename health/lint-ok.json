@@ -7,7 +7,15 @@
     "agent-harness-roadmap|langchain-persistent-agents-paper": "judge: both say keep state in the runtime, they agree",
     "app-growth-checklist|tiktok-slideshow-app-marketing": "judge: both push organic short-form, the playbook is one item of the checklist",
     "claude-code-agent-tree|model-routing-orchestrator-prompt": "judge: two compatible routing recipes, Fable orchestrates in both",
-    "agent-mistakes-to-checks|agents-md-eval-trim": "judge: both turn rules into checks, they agree"
+    "agent-mistakes-to-checks|agents-md-eval-trim": "judge: both turn rules into checks, they agree",
+    "gemini-tripo-character-pipeline|tripo-to-game-ready-character": "judge: two Tripo-to-character pipelines, they agree",
+    "astra-keyframe-animation-mcp|blender-mcp-storybook-hero-workflow": "judge: both agent-driven character animation, no conflict",
+    "blender-mcp-storybook-hero-workflow|hollow-warden-blender-repos": "judge: both agent rigs with cloth bone chains, they agree",
+    "agent-config-sync-setup|agents-md-eval-trim": "judge: sync one rules file vs trim it, compatible",
+    "model-routing-orchestrator-prompt|opus-presentation-prompt": "judge: routing prompt vs presentation prompt, different subjects",
+    "claude-code-reactive-theme|claude-live-ui-comments": "judge: theme mod vs UI comments, different features",
+    "claude-code-agent-tree|obsidian-hermes-agent-workflow": "judge: agent tree vs vault-in-git workflow, no shared claim",
+    "native-swift-app-tip|tiny-3d-exercise-animations": "judge: both favour native on-device iOS, they agree"
   },
   "claims": {}
 }

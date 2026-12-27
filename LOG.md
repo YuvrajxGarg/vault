@@ -1743,3 +1743,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - A topics/ai/design-decision-log-prompt.jpg
 - A topics/ai/design-decision-log-prompt.md
 - M topics/design/ai-slop-design-rules.md
+
+## [2026-12-27 05:03] ingest | add: Agent game tooling advice · 7298d23
+- M ME.md
+- M TASTE.md
+- A topics/gamedev/agent-game-tooling-advice.md
+
+## [2026-12-27 08:43] suggest | suggest: 2 build ideas for 2026-12-27 · 70cff08

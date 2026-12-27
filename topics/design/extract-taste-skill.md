@@ -28,3 +28,4 @@ Add this + make this a skill in our second brain also what is shown here . We sh
 - Skill page: https://www.ui-skills.com/skills/ibelick/extract-taste
 - Install the original: `npx skills add https://github.com/ibelick/skills --skill extract-taste` (it writes `taste/<slug>/index.html` canvases).
 - 2026-12-06: built the brain's own version, `tools/extract-taste/` (makes a JSON Canvas board in `canvases/taste-<slug>.canvas` and a `## Taste` section on the source note), plus `scripts/taste_canvas.mjs` for taste boards from saved notes.
+- [[ayush-soni-visual-design-post]]: first look broken down with this skill

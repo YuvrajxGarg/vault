@@ -19,3 +19,6 @@ Runaway Light Rig: a rhythm game where every note you hit fires a light rig in a
 
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
+
+## Notes
+- [[tv-stack-music-toy]]: another of my load-your-own-song music games

@@ -294,7 +294,7 @@ https://x.com/milindlabs/status/2133226263250923964?a=I07JYtWIon63vJbN1Iw&s=46
 - [[agent-harness-roadmap]]: the same kind of what-to-learn list, for agent harnesses in general
 - [[cloudflare-computer-agent-sandbox]]: a sandboxed computer for agents, the safety side of this list
 - [[claptrap-agent-app]]: an agent app UI, next to the agent UI terms here
-- [[astra-realistic-games-guide]]: both prompting, agents
+- [[astra-realistic-games-guide]]: tips for steering a long agent build
 
 ============================================================
 Astra keyframe animation  (topics/animation/astra-keyframe-animation-mcp.md)
@@ -324,7 +324,7 @@ https://x.com/kiaran_ritchie/status/2132892169233158294?a=Z6dEBmkvsP1zsKjFVxw&s=
 - [[claude-blender-samurai-build]]: Claude rigging and animating a character in Blender with code
 - [[blender-mcp-storybook-hero-workflow]]: same idea, an agent driving a 3D app over MCP to make a character
 - [[cascadeur-2026-3-release]]: AI-assisted character posing and keyframing
-- [[humanoit-character-editor]]: both 3d-character, mcp, agents
+- [[humanoit-character-editor]]: agent drives a 3D character app
 
 ============================================================
 pxlvzn YouTube channel  (projects/pxlvzn-youtube-channel/project.md)
@@ -1149,7 +1149,7 @@ https://x.com/majidmanzarpour/status/2129247593888931958
 - [[ac9-cloth-sim-agent]]: also an agent driving a Tripo-made 3D asset
 - [[claude-blender-samurai-build]]: another AI-built 3D character
 - [[tripo-to-game-ready-character]]: Tripo pipelines to game-ready characters
-- [[humanoit-character-editor]]: both 3d-character, mcp
+- [[humanoit-character-editor]]: another agent-driven 3D character pipeline
 
 ============================================================
 Extract-taste skill  (topics/design/extract-taste-skill.md)
@@ -1181,6 +1181,7 @@ Add this + make this a skill in our second brain also what is shown here . We sh
 - Skill page: https://www.ui-skills.com/skills/ibelick/extract-taste
 - Install the original: `npx skills add https://github.com/ibelick/skills --skill extract-taste` (it writes `taste/<slug>/index.html` canvases).
 - 2026-12-06: built the brain's own version, `tools/extract-taste/` (makes a JSON Canvas board in `canvases/taste-<slug>.canvas` and a `## Taste` section on the source note), plus `scripts/taste_canvas.mjs` for taste boards from saved notes.
+- [[ayush-soni-visual-design-post]]: first look broken down with this skill
 
 ============================================================
 Deformable splats sim  (topics/gamedev/deformable-gaussian-splats-sim.md)
@@ -1256,7 +1257,7 @@ The full CLI prompt is in his reply: https://x.com/maxt3chno/status/212922844699
 
 - [[claude-blender-samurai-build]]: also Claude driving Blender with Python scripts only
 - [[escapement-blender-short-film]]: Claude plus Blender making a full 3D piece
-- [[astra-blender-moth-film]]: both 3d-art, blender
+- [[astra-blender-moth-film]]: agent-built Blender scene, no hands on Blender
 
 ============================================================
 AC9 Cloth Sim agent  (topics/gamedev/ac9-cloth-sim-agent.md)
@@ -1486,7 +1487,7 @@ https://x.com/divaagurlxw/status/2128754524705939513?a=LHeSODg0YlsiroCXptQ&s=46
 - [[cloudflare-computer-agent-sandbox]]: a sandbox for step 4
 - [[agent-secret-swap-proxy]]: least-privilege credentials for agents, step 4
 - [[langchain-persistent-agents-paper]]: how to build long-running agent harnesses
-- [[computer-use-agent-vocabulary]]: both agents
+- [[computer-use-agent-vocabulary]]: building your own agent, from the inside
 
 ============================================================
 AGENTS.md eval trim  (topics/ai/agents-md-eval-trim.md)
@@ -2579,7 +2580,7 @@ https://x.com/semichenkko/status/2125295328861511851?a=vWyTF9Ih9JEiL4LxHR8&s=20
 - [[blender-mcp-vs-cli]]: Claude scripting Blender with Python
 - [[ac9-cloth-sim-agent]]: Claude driving Blender for characters
 - [[human-generator-blender-addon]]: building a human body in Blender
-- [[astra-keyframe-animation-mcp]]: both rigging, 3d-character
+- [[astra-keyframe-animation-mcp]]: agent rigs and animates a character
 
 ============================================================
 Chris Nijhof designer  (topics/design/chris-nijhof-ui-designer.md)
@@ -2633,7 +2634,7 @@ https://x.com/EugeneDyabin/status/2125937757151285478?a=yTzg4f-m_aBKUJ8bC50&s=20
 - [[toyxyz-blender-retargeter]]: another tool for getting mocap onto characters
 - [[procedural-arm-rig-demo]]: IK rigging, like Cascadeur's new IK chains
 - [[claude-blender-samurai-build]]: rigged character ready to animate
-- [[astra-keyframe-animation-mcp]]: both rigging, mcp, 3d-character
+- [[astra-keyframe-animation-mcp]]: AI help for keyframing a rig
 
 ============================================================
 AnyVFX shader skill  (topics/gamedev/anyvfx-shader-skill.md)
@@ -3104,7 +3105,7 @@ https://x.com/joshuajohnsonai/status/2122836076515799287?a=tpNaFMTm4-1G6dSP2vc&s
 Related: [[blender-mcp-storybook-hero-workflow]] (another agent-driven Blender character workflow).
 - [[unreal-november-learning]]: MetaHumans and agents in Unreal
 - [[human-generator-blender-addon]]: Blender addons that make realistic humans
-- [[humanoit-character-editor]]: both 3d-character, mcp, agents
+- [[humanoit-character-editor]]: agent builds realistic characters from photos
 
 ============================================================
 Claude video edit  (topics/video-editing/claude-video-edit.md)
@@ -3508,7 +3509,7 @@ https://www.instagram.com/reel/Dfu-teMSFrr/?xtok=MW45cXQ1b3c2enB4aw==
 
 ## Notes
 The skill repo from the reel is [[unslop-ui-skill]] (github.com/heydamir/unslop). Related: [[astryx-design-system]], [[cinematic-film-skill]]
-- [[design-decision-log-prompt]]: both prompting, visual-design
+- [[design-decision-log-prompt]]: another way to keep agents from making slop
 
 ============================================================
 Escapement Blender film  (topics/ai/escapement-blender-short-film.md)
@@ -3541,7 +3542,7 @@ Repo: https://github.com/Leonxlnx/escapement
 - [[raea-render-engine]]: agents writing code that renders video
 - [[claude-video-tools-compared]]: Claude making 3D video scenes
 - [[blender-mcp-vs-cli]]: Blender work done with AI
-- [[astra-blender-moth-film]]: both 3d-art, blender, agents
+- [[astra-blender-moth-film]]: another Blender film built only by prompting
 
 ============================================================
 Viggle Remake model  (topics/video-editing/viggle-remake-open-model.md)
@@ -4077,6 +4078,9 @@ TV Stack: play a wall of TVs like an instrument. Every key is a note and a scree
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
+## Notes
+- [[runaway-light-rig]]: another of my load-your-own-song music games
+
 vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/tv-stack-music-toy/AGENTS.md, projects/tv-stack-music-toy/log.md
 
 ============================================================
@@ -4309,6 +4313,9 @@ Runaway Light Rig: a rhythm game where every note you hit fires a light rig in a
 
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
+
+## Notes
+- [[tv-stack-music-toy]]: another of my load-your-own-song music games
 
 vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/runaway-light-rig/AGENTS.md, projects/runaway-light-rig/log.md
 
@@ -5791,6 +5798,7 @@ cool visual design
 - Read via Social Reader (2-post thread, 4 images), backfilled 2026-11-12.
 - Studio contact in the thread: hex.inc/contact
 - [[chris-nijhof-ui-designer]]: designer to follow for visuals
+- [[extract-taste-skill]]: the skill used to break this look down
 
 ============================================================
 Pixel sprite search  (topics/gamedev/pixel-search-sprite-database.md)
@@ -5963,7 +5971,7 @@ https://x.com/rewind02/status/2119821740058546282?a=4tYjy-hUHaGuRBuPsQw&s=20
 - [[cascadeur-2026-3-release]]: animating rigged 3D characters
 - [[claude-blender-samurai-build]]: Claude building a character in Blender
 - [[hollow-warden-blender-repos]]: Claude rigging a character in Blender
-- [[astra-keyframe-animation-mcp]]: both rigging, mcp, 3d-character
+- [[astra-keyframe-animation-mcp]]: agent animates a rigged character over MCP
 
 ============================================================
 500-0 game  (topics/gamedev/thechase500-cricket-chase-game.md)

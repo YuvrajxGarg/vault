@@ -19,3 +19,6 @@ TV Stack: play a wall of TVs like an instrument. Every key is a note and a scree
 
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
+
+## Notes
+- [[runaway-light-rig]]: another of my load-your-own-song music games
