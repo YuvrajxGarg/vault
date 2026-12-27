@@ -1750,3 +1750,15 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - A topics/gamedev/agent-game-tooling-advice.md
 
 ## [2026-12-27 08:43] suggest | suggest: 2 build ideas for 2026-12-27 · 70cff08
+
+## [2026-12-27 09:44] lint | links: weekly check · 5042c65
+- M topics/ai/agent-harness-roadmap.md
+- M topics/ai/blender-mcp-vs-cli.md
+- M topics/ai/computer-use-agent-vocabulary.md
+- M topics/ai/escapement-blender-short-film.md
+- M topics/animation/astra-keyframe-animation-mcp.md
+- M topics/animation/blender-mcp-storybook-hero-workflow.md
+- … 9 more files
+
+## [2026-12-27 13:34] project | log: pxlvzn-youtube-channel 2026-12-27 (from chat) · f517946
+- M projects/pxlvzn-youtube-channel/log.md
