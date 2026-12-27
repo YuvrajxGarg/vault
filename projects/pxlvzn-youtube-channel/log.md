@@ -2,6 +2,18 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-27 · Captcha video: three Shorts
+
+**Status:** Three stand-alone vertical Shorts (34 to 47 s) cut from the captcha video's voiceover, delivered with titles; waiting for notes.
+
+**Learned**
+- Rebuild the UIs natively at 1080x1920 instead of cropping the 16:9 cut; the same desktop engine works with the canvas swapped.
+- Keep window zoom under about 1.05 in vertical, or text gets cut at the frame edge.
+- Open on something visual (a captcha), not a page of text.
+
+**Next**
+- Apply his notes, then upload with the full video set as the related video.
+
 ## 2026-12-26 · Captcha video cut v2
 
 **Status:** Cut v2 (6:22) delivered, awaiting his notes.
