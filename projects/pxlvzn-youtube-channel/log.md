@@ -2,6 +2,23 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-29 · Human-made graphics look, first test
+
+**Status:** captcha video did well (6K views, 70% still watching at 0:30), but viewers can still tell the graphics are AI. Rebuilt 4 of its scenes (33 s) in a new look as a before/after; verdict pending.
+
+**Learned**
+- What read as AI: the same dark rounded app window on every graphic, lime on charcoal with glows, Inter + JetBrains Mono, everything centred, one smooth ease with no motion blur, no light or lens.
+- New look to test: type filmed off a real screen, or black and red ink on paper under a lamp, with shutter blur, depth of field and a camera that chases the action.
+
+**Taste**
+- He wants fonts people really use: Helvetica, Montserrat, Roboto Mono, for numbers and animations too.
+
+**Mistakes and fixes**
+- Captions sat on top of on-screen text in the published cut; check captions against every scene.
+
+**Next**
+- Get his verdict on the before/after, then use the look on the next video.
+
 ## 2026-12-27 · Captcha video: three Shorts
 
 **Status:** Three stand-alone vertical Shorts (34 to 47 s) cut from the captcha video's voiceover, delivered with titles; waiting for notes.
