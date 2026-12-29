@@ -2,6 +2,24 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Human-made look meets MacBook desktop
+
+**Status:** The filmed-type graphics test was liked, then rebuilt inside a realistic macOS desktop on the same 33 seconds. Waiting for a verdict on the blend.
+
+**Learned**
+- Windows only read as AI when every graphic gets the same dark rounded one. Light macOS windows, each app with its own chrome and size, read as a real desktop.
+- The cursor has to do the work: drag the timer in, select the number, click the field, bend the letters.
+- Start close on the content and pull back to the full desktop at the end of a beat.
+
+**Mistakes and fixes**
+- A chart held still for two seconds with no cursor, which broke the screen-recording feel. Added a wandering cursor.
+
+**Taste**
+- Likes the filmed, inked type look, and wants it mixed with the MacBook interface style.
+
+**Next**
+- If the blend is approved, add it to the edit rules and use it on the next video.
+
 ## 2026-12-29 · Human-made graphics look, first test
 
 **Status:** captcha video did well (6K views, 70% still watching at 0:30), but viewers can still tell the graphics are AI. Rebuilt 4 of its scenes (33 s) in a new look as a before/after; verdict pending.
