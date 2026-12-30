@@ -2,6 +2,21 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · You Talk Like ChatGPT v2
+
+**Status:** Second cut (5:09) sent, waiting for notes.
+
+**Mistakes and fixes**
+- Clip and rewind words were cut off because transcript word times ran 0.1 to 0.3 s early. Fix: set every clip edge from a spectrogram.
+- The parliament clip was out of sync because the source file's sound was 5.74 s late. Fix: measure lip sync with a model, on the source and on the final export.
+- Silent holds added for reading time felt like random pauses. Fix: trimmed every pause, about 30 s shorter.
+
+**Taste**
+- Cartoon slides did not fit the video. Replaced with a dark desktop and things you'd really find on a computer: transcripts, chats, notes.
+
+**Next**
+- His notes on v2, then thumbnails and upload copy if asked.
+
 ## 2026-12-30 · Talk like ChatGPT, first cut
 
 **Status:** First full cut (5:41) of "You Talk Like ChatGPT Now" rendered; awaiting his notes.
