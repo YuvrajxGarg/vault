@@ -2,6 +2,20 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · ChatGPT words video posted, Shorts cut
+
+**Status:** "You Talk Like ChatGPT Now" (5:09) is posted. Three standalone vertical Shorts are cut from it (62, 47 and 39 s), with titles, descriptions and tags, waiting for notes.
+
+**Learned**
+- Shorts are built by picking whole sentences from the finished voice track, so each one is a complete story without the long video.
+- For vertical, rebuild each window for the tall frame instead of cropping the wide edit.
+
+**Mistakes and fixes**
+- The first clip's picture ran 3 frames ahead of its sound; fixed by using the same clip start as the long video.
+
+**Next**
+- Upload the Shorts with the long video set as Related video.
+
 ## 2026-12-30 · Talk like ChatGPT thumbnails picked
 
 **Status:** he picked three for a YouTube title and thumbnail test: JOIN US ring (score 99), crowd with logos on mouths and no copy (95), English to ChatGPT translator (90).
