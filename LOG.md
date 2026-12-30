@@ -1769,3 +1769,55 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 ## [2026-12-28 03:13] suggest | suggest: 2 build ideas for 2026-12-28 · 93e10e1
 
 ## [2026-12-29 03:13] suggest | suggest: 2 build ideas for 2026-12-29 · ecd35e6
+
+## [2026-12-29 22:00] sync | sync: vault from windows (pxlvzn-youtube-channel): 1 pull · fe050d4
+- M ME.md
+- M TASTE.md
+- M projects/.sync/windows.json
+
+## [2026-12-29 23:23] project | log: pxlvzn-youtube-channel 2026-12-29 (from chat) · ef8541e
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 00:39] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · e6fb863
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 08:43] suggest | suggest: 2 build ideas for 2026-12-30 · aae697d
+
+## [2026-12-30 12:39] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 152d6cc
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 13:35] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 1a5d550
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 15:19] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 5d59331
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:11] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · e30c666
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:15] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · c7f1975
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:21] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 95a9c9a
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:27] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 2cbbef2
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:33] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · e1b1ed9
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:37] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 3d8ca99
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:46] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 403afa1
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:50] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · d03c6c3
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 17:56] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 8b5e396
+- M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-30 18:40] project | log: pxlvzn-youtube-channel 2026-12-30 (from chat) · 759a2e2
+- M projects/pxlvzn-youtube-channel/log.md
