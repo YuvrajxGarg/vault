@@ -2,6 +2,18 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · You Talk Like ChatGPT thumbnails v1
+
+**Status:** 6 thumbnails with paired titles made, awaiting his notes.
+
+**Learned**
+- The six videos that did 7K to 10K all have a household name or a line aimed at the viewer. Orders like "PROVE YOU'RE HUMAN" fit both.
+- The topic needs one object that says it without the title: here a ChatGPT speech bubble with "delve" on or near the mouth.
+- Competitors on this topic use small thin text and "this isn't real" / "this gives it away", so the fat cream and red type stands apart.
+
+**Next**
+- Get his pick, then make variations of it.
+
 ## 2026-12-30 · You Talk Like ChatGPT v3 music
 
 **Status:** Same cut with new music sent, waiting for notes.
