@@ -2,6 +2,16 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like ChatGPT thumbnails v7
+
+**Status:** v6 ideas liked but the message was unclear; 4 joke-led ones sent, awaiting his pick.
+
+**Learned**
+- A clever object is not enough: the thumbnail should be a joke that says the topic even with the title hidden.
+
+**Taste**
+- Fun and clear beats clever and abstract.
+
 ## 2026-12-30 · Talk like ChatGPT thumbnails v6
 
 **Status:** v5 rejected as a rehash of his old thumbnails; 4 concept-led ones sent, awaiting his pick.
