@@ -2,6 +2,19 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like ChatGPT thumbnails v5
+
+**Status:** v4 rejected; 5 new thumbnails sent in the look of his live ones, awaiting his pick.
+
+**Learned**
+- Compare every new thumbnail beside his published ones before sending.
+
+**Mistakes and fixes**
+- v4 leaned on AI-generated crowds and black and white cut-outs and read as AI and sloppy; v5 uses only real colour photos, the live type block and one app element made in code.
+
+**Taste**
+- One big real face, stacked words, one clean object, dark warm background.
+
 ## 2026-12-30 · Talk like ChatGPT thumbnails v4
 
 **Status:** 8 thumbnails with real AI logos sent, awaiting his pick.
