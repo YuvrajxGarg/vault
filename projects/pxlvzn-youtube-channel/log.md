@@ -2,6 +2,19 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · ChatGPT thumbnails v2, smaller text
+
+**Status:** v1 rejected; v2 (7 options) made around one photographic idea each, awaiting his notes.
+
+**Mistakes and fixes**
+- v1 text filled half the frame and all six shared one layout. v2 puts the idea in the picture and keeps the words to one or two short lines, or none.
+
+**Taste**
+- Smaller text, stronger composition of the imagery, a visual that explains the topic without looking sloppy.
+
+**Next**
+- Get his pick and refine it.
+
 ## 2026-12-30 · You Talk Like ChatGPT thumbnails v1
 
 **Status:** 6 thumbnails with paired titles made, awaiting his notes.
