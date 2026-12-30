@@ -2,6 +2,14 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · You Talk Like ChatGPT v3 music
+
+**Status:** Same cut with new music sent, waiting for notes.
+
+**Taste**
+- The quirky, groovy tracks felt childish. He wants music that is serious, but not too serious, and fits the darker look.
+- Now using "77 Cycles" and "Unfinished Stories" (Lennon Hutton) and "Leveler" (Alan Ellis), all from Epidemic Sound.
+
 ## 2026-12-30 · You Talk Like ChatGPT v2
 
 **Status:** Second cut (5:09) sent, waiting for notes.
