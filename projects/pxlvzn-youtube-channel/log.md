@@ -2,6 +2,19 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like ChatGPT thumbnails v6
+
+**Status:** v5 rejected as a rehash of his old thumbnails; 4 concept-led ones sent, awaiting his pick.
+
+**Learned**
+- What made the captcha thumbnail work: one familiar object from the topic fills the frame and the face is its content.
+
+**Mistakes and fixes**
+- v5 copied the layout and photos of live thumbnails; v6 starts from the script and uses a word search, Wordle, a voice note and a mouth chart.
+
+**Taste**
+- Wants out-of-the-box ideas drawn from the script, not logos or cards beside a face.
+
 ## 2026-12-30 · Talk like ChatGPT thumbnails v5
 
 **Status:** v4 rejected; 5 new thumbnails sent in the look of his live ones, awaiting his pick.
