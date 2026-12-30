@@ -2,6 +2,27 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like ChatGPT, first cut
+
+**Status:** First full cut (5:41) of "You Talk Like ChatGPT Now" rendered; awaiting his notes.
+
+**Learned**
+- The print look (black ink plus one red) mixes well with the MacBook desktop when each scene picks one of the two.
+- One colour rule carries the story: red ink is ChatGPT's words, black is human speech.
+- A still camera with moving objects replaces the zooms he disliked last time.
+
+**Mistakes and fixes**
+- Highlights washed out the text under them: draw the marker as a multiply layer.
+- Scrolling text had no motion blur because line slots changed each frame: keep slots stable.
+- Captions collided with content in three scenes: check captions on a contact sheet of the whole film.
+- Footage reuse terms were checked after the edit: check them before picking a clip.
+
+**Taste**
+- Wants tactile graphics with personality, not plain shapes, and few zooms.
+
+**Next**
+- His notes on the cut, then thumbnails and upload copy.
+
 ## 2026-12-30 · You Talk Like ChatGPT script
 
 **Status:** Script v1 written for the next video, "You Talk Like ChatGPT Now", with clips and a fact check. Waiting for feedback before the voiceover.
