@@ -2,6 +2,18 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · You Talk Like ChatGPT script
+
+**Status:** Script v1 written for the next video, "You Talk Like ChatGPT Now", with clips and a fact check. Waiting for feedback before the voiceover.
+
+**Learned**
+- The hook makes the viewer the subject: the narration hides three ChatGPT words, then rewinds and shows them.
+- Read the current version of a study, not the press coverage. The newest version dropped one podcast category and changed the headline numbers.
+
+**Next**
+- Script feedback, then the ElevenLabs text
+- Listen to the researcher's reel and confirm which clips say "delve"
+
 ## 2026-12-30 · Human-made look meets MacBook desktop
 
 **Status:** The filmed-type graphics test was liked, then rebuilt inside a realistic macOS desktop on the same 33 seconds. Waiting for a verdict on the blend.
