@@ -2,6 +2,22 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like ChatGPT thumbnails v4
+
+**Status:** 8 thumbnails with real AI logos sent, awaiting his pick.
+
+**Learned**
+- Generate scenes with blank cards, detect the cards by code, then place the real logo SVGs on them.
+
+**Mistakes and fixes**
+- Card detection also caught dark hair on the red scene, so tiny logos landed on heads; filtered by card size.
+
+**Taste**
+- Wants real product logos over a generic "AI" card, with varied layouts but the same house type and colours.
+
+**Next**
+- He picks a main and an A/B partner.
+
 ## 2026-12-30 · Talk like AI thumbnails v3
 
 **Status:** v3 (7 options) built on the crowd idea he liked, awaiting his pick.
