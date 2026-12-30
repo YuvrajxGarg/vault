@@ -2,23 +2,14 @@
  "machine": "windows",
  "os": "Windows 11",
  "python": "3.13.1",
- "last_ok": "2026-12-29T22:00:14+05:30",
- "last_change": "2026-12-29T22:00:14+05:30",
- "failures": [
-  {
-   "at": "2026-12-27T22:00:05+05:30",
-   "error": "git fetch --quiet origin main failed: fatal: unable to access 'https://github.com/YuvrajxGarg/vault.git/': Could not resolve host: github.com"
-  },
-  {
-   "at": "2026-12-28T22:00:05+05:30",
-   "error": "git fetch --quiet origin main failed: fatal: unable to access 'https://github.com/YuvrajxGarg/vault.git/': Could not resolve host: github.com"
-  }
- ],
+ "last_ok": "2026-12-30T22:00:26+05:30",
+ "last_change": "2026-12-30T22:00:26+05:30",
+ "failures": [],
  "backup": {
-  "at": "2026-12-23T22:00:11+05:30",
-  "file": "second-brain-2026-12-23.bundle",
-  "bytes": 13953525,
-  "commit": "9610bce",
-  "kept": 4
+  "at": "2026-12-30T22:00:18+05:30",
+  "file": "second-brain-2026-12-30.bundle",
+  "bytes": 14113245,
+  "commit": "06be64f",
+  "kept": 5
  }
 }
