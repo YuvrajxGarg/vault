@@ -2,6 +2,16 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like ChatGPT thumbnails picked
+
+**Status:** he picked three for a YouTube title and thumbnail test: JOIN US ring (score 99), crowd with logos on mouths and no copy (95), English to ChatGPT translator (90).
+
+**Taste**
+- One clear idea, dark plus red, little or no copy. Logos over mouths won twice.
+
+**Next**
+- Compare the real test result with the scores.
+
 ## 2026-12-30 · Talk like ChatGPT thumbnails v7
 
 **Status:** v6 ideas liked but the message was unclear; 4 joke-led ones sent, awaiting his pick.
