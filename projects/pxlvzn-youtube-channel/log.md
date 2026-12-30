@@ -2,6 +2,22 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-30 · Talk like AI thumbnails v3
+
+**Status:** v3 (7 options) built on the crowd idea he liked, awaiting his pick.
+
+**Learned**
+- A crowd with a card over every mouth and one person without it reads instantly, even with no words.
+
+**Mistakes and fixes**
+- v2 used unknown faces and only the ChatGPT logo. v3 uses familiar faces and a general "AI" card.
+
+**Taste**
+- Thumbnails need a face viewers already know.
+
+**Next**
+- Get his pick and refine it.
+
 ## 2026-12-30 · ChatGPT thumbnails v2, smaller text
 
 **Status:** v1 rejected; v2 (7 options) made around one photographic idea each, awaiting his notes.
