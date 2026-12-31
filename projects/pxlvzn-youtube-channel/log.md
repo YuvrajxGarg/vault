@@ -2,6 +2,19 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-31 · Krillion script v3, game design angle
+
+**Status:** Krillion case study rewritten around why the game works: the idea, the execution, why copies fall flat, then smart AI use. Waiting on script notes or the voiceover.
+
+**Mistakes and fixes**
+- The earlier scripts were built around "was it made with AI?" and felt forced. AI now comes in only near the end, for the one job it does well (answer lists, checked by a person).
+
+**Taste**
+- For a case study on a good product, lead with why it is good; don't force AI in as the spine.
+
+**Next**
+- Check the quotes against the game's FAQ and the Fast Company interview, then voiceover and edit.
+
 ## 2026-12-31 · Krillion case study: research, script v1
 
 **Status:** Research, angle and script v1 drafted for a case study on the daily trivia game Krillion. Awaiting his notes.
