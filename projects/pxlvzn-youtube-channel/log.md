@@ -2,6 +2,22 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-31 · Krillion case study first cut
+
+**Status:** first cut (5:03) rendered and sent for notes.
+
+**Learned**
+- A drawn world taken from the subject (an ocean where depth is the score) carries most of the explaining without on-screen headings.
+- Streamer footage reads best as a game crop with the face as its own card, and the chat cropped out.
+
+**Mistakes and fixes**
+- A planned clip was outside the downloaded range; the transcript check caught it and a better moment replaced it.
+- Five shots sat still for over a second; a freeze check on the render found them.
+- Four render workers ran out of memory once; use two.
+
+**Next**
+- His notes on the cut, then thumbnails and upload copy.
+
 ## 2026-12-31 · Krillion script v3, game design angle
 
 **Status:** Krillion case study rewritten around why the game works: the idea, the execution, why copies fall flat, then smart AI use. Waiting on script notes or the voiceover.
