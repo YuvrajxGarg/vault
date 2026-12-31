@@ -2,6 +2,25 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-31 · Krillion thumbnails picked for test
+
+**Status:** Three Krillion case study thumbnails are in the YouTube test, results pending. Predicted scores: "Name a game nobody can copy" +100 (89), "Name a reason to stop playing" 0/100 (88), "Name a game everyone is playing" 10/100 (84).
+
+**Learned**
+- The game's own question card used as the joke, one big pixel krill and a huge outlined score beat every other layout. The same style without the card scored 65.
+- Small pixel-font text scored 46; chunky outlined house type scored 76 and up.
+
+**Mistakes and fixes**
+- Photoreal AI props read as kitsch and flat shapes on empty charcoal read as unfinished. Detailed pixel art on dark water fixed both.
+- Several game UI widgets at once were too cluttered. Use one.
+- Files reached the upload window before AI metadata was stripped. Strip in the same step as the copy.
+
+**Taste**
+- One glossy side-view pixel krill, large in frame, in channel colours: dark, cream and red.
+
+**Next**
+- Record which thumbnail wins the YouTube test.
+
 ## 2026-12-31 · Krillion case study first cut
 
 **Status:** first cut (5:03) rendered and sent for notes.
