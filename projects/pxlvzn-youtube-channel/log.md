@@ -2,6 +2,18 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2026-12-31 · Krillion case study: research, script v1
+
+**Status:** Research, angle and script v1 drafted for a case study on the daily trivia game Krillion. Awaiting his notes.
+
+**Learned**
+- AI use is confirmed only for answer lists and rarity scoring (the game's own FAQ). Image watermarks are reported by players; vibe-coded code is unproven, so the script asks instead of claiming.
+- AI-plays-Krillion videos are already crowded; why the copies failed is the open gap.
+
+**Next**
+- Run the SynthID check on a background image on camera.
+- Match every quote to the original page before the voiceover.
+
 ## 2026-12-30 · ChatGPT words video posted, Shorts cut
 
 **Status:** "You Talk Like ChatGPT Now" (5:09) is posted. Three standalone vertical Shorts are cut from it (62, 47 and 39 s), with titles, descriptions and tags, waiting for notes.
