@@ -28,3 +28,4 @@ Cool game visual style, art style.
 - Read via Social Reader (caption + video frames).
 - Related: [[godot-waterfall-texture-array-shader]]
 - [[quorum-godot-devlog]]: indie Godot devlogs
+- [[troubled-passage-combat-wip]]: both low-poly, game-inspiration

@@ -1850,3 +1850,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 
 ## [2026-12-31 18:50] project | log: pxlvzn-youtube-channel 2026-12-31 (from chat) · 2c47565
 - M projects/pxlvzn-youtube-channel/log.md
+
+## [2026-12-31 22:00] sync | sync: vault from windows (pxlvzn-youtube-channel): 1 pull · 93f1cc9
+- M ME.md
+- M TASTE.md
+- M projects/.sync/windows.json
+
+## [2027-01-01 08:43] suggest | suggest: 2 build ideas for 2027-01-01 · 9427b96

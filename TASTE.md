@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 206 entries, 103 with style notes. Rebuilt on every filing._
+_From 207 entries, 104 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -130,7 +130,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 - `asset-source`: 5
 - `style-ref`: 23
 - `website-ref`: 7
-- `game-ref`: 4
+- `game-ref`: 5
 - `tool`: 38
 - `technique`: 50
 - `advice`: 11
@@ -299,6 +299,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 - **green and red on charcoal**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **green checkmark accents**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
+- **grey blockout level**: [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md)
 - **grey clay mannequin**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
 - **grey grid test level**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **grey prototype level**: [Godot foot IK](topics/gamedev/godot-foot-ik-als.md)
@@ -325,6 +326,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 - **ink splash burst**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
+- **isometric top-down camera**: [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md)
 - **items sliding into done list**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **launch film motion**: [Captcha launch film](topics/design/captcha-launch-film.md)
 - **lead-to-subagent tree lines**: [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md)
@@ -337,6 +339,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 - **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **low poly low-res textures**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
+- **low-poly medieval props**: [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md)
 - **macro cd drive close-up**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **macro moth wing scales**: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md)
 - **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
@@ -346,6 +349,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 - **metallic gold and rose gold**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
 - **minimal dark sidebar filters**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **minimal hud**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
+- **minimal rpg hud**: [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md)
 - **misty desaturated battlefield**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **monochrome ui**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
 - **monospace detail line**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
@@ -409,6 +413,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 - **receipt cards**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **red and black**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
 - **red and black samurai armour on grey stage**: [Claude Blender samurai](topics/animation/claude-blender-samurai-build.md)
+- **red and white outfits**: [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md)
 - **red ink outline accents**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **ring-progress workload chips**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **robot hand silhouette on white**: [Astra Blender moth film](topics/ai/astra-blender-moth-film.md)
@@ -501,6 +506,7 @@ _From 206 entries, 103 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md) (`game-ref`): punchy top-down melee with destructible props and ragdoll knockbacks
 - [Humanoit character editor](topics/gamedev/humanoit-character-editor.md) (`tool`): an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
 - [Astra Blender moth film](topics/ai/astra-blender-moth-film.md) (`style-ref`): a whole cinematic Blender piece made from scratch by an AI model, without a person opening Blender once
 - [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md) (`tool`): edit any video with shaders, no AI video model
