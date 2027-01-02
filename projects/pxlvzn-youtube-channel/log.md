@@ -2,6 +2,20 @@
 
 Dated entries, newest first: status, what was learned, mistakes and fixes, taste notes.
 
+## 2027-01-02 · PewDiePie ban script v1
+
+**Status:** script v1 written for "OpenAI Keeps Banning PewDiePie" (1,040 words, 14 clips, about 6 minutes). Waiting for notes or the voiceover.
+
+**Learned**
+- Check how other videos on the same topic open before writing the hook.
+- Opening and closing on the same odd word ("recidivism") gives the script a clean loop.
+
+**Taste**
+- Scripts should sound like a friend talking to a friend: casual, normal lingo, nothing overdone. Mix a person's real name with their known name.
+
+**Next**
+- Record the voiceover, then edit in the Krillion style with new music.
+
 ## 2026-12-31 · Krillion thumbnails picked for test
 
 **Status:** Three Krillion case study thumbnails are in the YouTube test, results pending. Predicted scores: "Name a game nobody can copy" +100 (89), "Name a reason to stop playing" 0/100 (88), "Name a game everyone is playing" 10/100 (84).
