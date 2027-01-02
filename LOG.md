@@ -1857,3 +1857,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M projects/.sync/windows.json
 
 ## [2027-01-01 08:43] suggest | suggest: 2 build ideas for 2027-01-01 · 9427b96
+
+## [2027-01-01 22:55] ingest | add: Troubled Passage combat · aa2dc91
+- M ME.md
+- M TASTE.md
+- M topics/gamedev/lastmaglab-top-down-shooter.md
+- A topics/gamedev/troubled-passage-combat-wip.jpg
+- A topics/gamedev/troubled-passage-combat-wip.md

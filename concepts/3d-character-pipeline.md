@@ -3,7 +3,7 @@ title: 3D character pipeline
 about: getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender
 match: [3d-character, rigging, cloth-sim]
 added: 2026-12-08
-synthesized: 2026-12-21
+synthesized: 2027-01-02
 ---
 
 ## Overview
@@ -32,6 +32,9 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
 - **Dress:** drape with a free cloth sim driven by the agent ([[ac9-cloth-sim-agent]]); photo to
   garments ([[terzi-photo-to-garments]], [[omnifabric-garment-to-3d]]); real-time neural cloth on
   small hardware ([[nedo-neural-cloth-solver]]).
+- **Simulate instead of model:** Flocker computes bone, muscle, skin and cloth physically on the GPU
+  (Rust, WebGPU, Bevy), so a body and its clothes deform from physics across generated poses
+  ([[flocker-body-cloth-sim]]).
 - **Animate:** retarget mocap across very different proportions with FK and root fixes
   ([[toyxyz-blender-retargeter]]), physics-assisted keys and text-to-motion
   ([[cascadeur-2026-3-release]]), an agent keying a rigged character pose by pose over MCP
@@ -53,7 +56,7 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_25 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
+_26 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Techniques and advice
 
@@ -71,6 +74,7 @@ _25 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Tools
 
+- [[flocker-body-cloth-sim]] Flocker body sim: a character engine that computes bone, muscle, skin and cloth physically on the GPU instead of modelling them
 - [[humanoit-character-editor]] Humanoit character editor: an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
 - [[human-generator-blender-addon]] Human Generator addon: realistic custom humans in Blender in seconds instead of days
 - [[gameable-splat-character]] Gameable splat character: photoreal talking characters running in the browser, from a single image

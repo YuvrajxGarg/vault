@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 207 entries, 104 with style notes. Rebuilt on every filing._
+_From 208 entries, 105 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -131,7 +131,7 @@ _From 207 entries, 104 with style notes. Rebuilt on every filing._
 - `style-ref`: 23
 - `website-ref`: 7
 - `game-ref`: 5
-- `tool`: 38
+- `tool`: 39
 - `technique`: 50
 - `advice`: 11
 - `idea`: 3
@@ -142,7 +142,7 @@ _From 207 entries, 104 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (46), #agents (44), #inspiration (34), #open-source (34), #to-try (34), #claude (24), #reference (23), #ui (22), #visual-design (21), #3d-character (19), #mcp (19), #desktop-app (18), #blender (17), #browser-game (15), #vfx (15), #workflow (14), #pxlvzn (12), #threejs (12), #claude-code (11), #prompting (11)
+#own-project (46), #agents (44), #inspiration (34), #open-source (34), #to-try (34), #claude (24), #reference (23), #ui (22), #visual-design (21), #3d-character (20), #mcp (19), #desktop-app (18), #blender (17), #browser-game (15), #vfx (15), #workflow (14), #pxlvzn (12), #threejs (12), #claude-code (11), #prompting (11)
 
 ### Style notes and where they come from
 
@@ -247,6 +247,7 @@ _From 207 entries, 104 with style notes. Rebuilt on every filing._
 - **dark pill nav bar**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **dark rounded cards**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **dark sci-fi floor**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
+- **dark slate editor ui**: [Flocker body sim](topics/gamedev/flocker-body-cloth-sim.md)
 - **dark slate grid floor**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **dark slate theme**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **dark teal stage**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
@@ -377,6 +378,7 @@ _From 207 entries, 104 with style notes. Rebuilt on every filing._
 - **painterly brushwork**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **painterly landscape backdrop**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **painterly stylised 3d**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
+- **painterly stylised 3d characters**: [Flocker body sim](topics/gamedev/flocker-body-cloth-sim.md)
 - **palette type scale and component swatches**: [Extract-taste skill](topics/design/extract-taste-skill.md)
 - **particle dissolve on delete**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **pastel blocks**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
@@ -492,6 +494,7 @@ _From 207 entries, 104 with style notes. Rebuilt on every filing._
 - **warm soft lighting**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
+- **warm tan accent buttons**: [Flocker body sim](topics/gamedev/flocker-body-cloth-sim.md)
 - **warm torchlit stone arena**: [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **watercolour and neon looks**: [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md)
@@ -506,6 +509,7 @@ _From 207 entries, 104 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Flocker body sim](topics/gamedev/flocker-body-cloth-sim.md) (`tool`): a character engine that computes bone, muscle, skin and cloth physically on the GPU instead of modelling them
 - [Troubled Passage combat](topics/gamedev/troubled-passage-combat-wip.md) (`game-ref`): punchy top-down melee with destructible props and ragdoll knockbacks
 - [Humanoit character editor](topics/gamedev/humanoit-character-editor.md) (`tool`): an agent turns a photo into a realistic 3D character, guided step by step by a wizard and LLM skills
 - [Astra Blender moth film](topics/ai/astra-blender-moth-film.md) (`style-ref`): a whole cinematic Blender piece made from scratch by an AI model, without a person opening Blender once

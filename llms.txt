@@ -36,6 +36,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [Flocker body sim](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/flocker-body-cloth-sim.md): `tool` · gamedev · a character engine that computes bone, muscle, skin and cloth physically on the GPU instead of modelling them
 - [Troubled Passage combat](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/troubled-passage-combat-wip.md): `game-ref` · gamedev · punchy top-down melee with destructible props and ragdoll knockbacks
 - [Design decision log prompt](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/design-decision-log-prompt.md): `technique` · ai · a prompt to avoid slop by making the agent list the taste calls it made on its own
 - [Agent game tooling advice](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/agent-game-tooling-advice.md): `advice` · gamedev · spend agent time on faster iteration and custom tools when making a game, it pays off over the whole project
